@@ -2476,7 +2476,6 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us",
             "cn"
           ]
         },
@@ -2498,7 +2497,6 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us",
             "cn"
           ]
         },
@@ -2520,7 +2518,6 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us",
             "cn"
           ]
         },
@@ -2542,7 +2539,6 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us",
             "cn"
           ]
         }
@@ -183141,8 +183137,7 @@
           },
           "availableRegions": [
             "jp",
-            "intl",
-            "us"
+            "intl"
           ]
         },
         {
@@ -183162,8 +183157,7 @@
           },
           "availableRegions": [
             "jp",
-            "intl",
-            "us"
+            "intl"
           ]
         },
         {
@@ -183183,8 +183177,7 @@
           },
           "availableRegions": [
             "jp",
-            "intl",
-            "us"
+            "intl"
           ]
         },
         {
@@ -183204,8 +183197,7 @@
           },
           "availableRegions": [
             "jp",
-            "intl",
-            "us"
+            "intl"
           ]
         }
       ]
@@ -183235,8 +183227,7 @@
           },
           "availableRegions": [
             "jp",
-            "intl",
-            "us"
+            "intl"
           ]
         },
         {
@@ -183256,8 +183247,7 @@
           },
           "availableRegions": [
             "jp",
-            "intl",
-            "us"
+            "intl"
           ]
         },
         {
@@ -183277,8 +183267,7 @@
           },
           "availableRegions": [
             "jp",
-            "intl",
-            "us"
+            "intl"
           ]
         },
         {
@@ -183298,8 +183287,7 @@
           },
           "availableRegions": [
             "jp",
-            "intl",
-            "us"
+            "intl"
           ]
         }
       ]
@@ -183329,8 +183317,7 @@
           },
           "availableRegions": [
             "jp",
-            "intl",
-            "us"
+            "intl"
           ]
         },
         {
@@ -183350,8 +183337,7 @@
           },
           "availableRegions": [
             "jp",
-            "intl",
-            "us"
+            "intl"
           ]
         },
         {
@@ -183371,8 +183357,7 @@
           },
           "availableRegions": [
             "jp",
-            "intl",
-            "us"
+            "intl"
           ]
         },
         {
@@ -183392,8 +183377,7 @@
           },
           "availableRegions": [
             "jp",
-            "intl",
-            "us"
+            "intl"
           ]
         }
       ]
@@ -187805,7 +187789,7 @@
       "id": 2026,
       "title": "ルミネイション",
       "artist": "Room97 feat.藍来いあ.",
-      "bpm": null,
+      "bpm": 85,
       "category": "maimai",
       "isLocked": true,
       "charts": [
@@ -187817,12 +187801,12 @@
           "version": "MAGiCAL",
           "noteDesigner": "-",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 155,
+            "hold": 10,
+            "slide": 4,
+            "touch": 8,
+            "break": 4,
+            "total": 181
           },
           "availableRegions": [
             "jp"
@@ -187836,12 +187820,12 @@
           "version": "MAGiCAL",
           "noteDesigner": "-",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 192,
+            "hold": 15,
+            "slide": 6,
+            "touch": 14,
+            "break": 4,
+            "total": 231
           },
           "availableRegions": [
             "jp"
@@ -187853,14 +187837,14 @@
           "level": "11+",
           "internalLevel": 11.9,
           "version": "MAGiCAL",
-          "noteDesigner": null,
+          "noteDesigner": "Jack",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 305,
+            "hold": 45,
+            "slide": 40,
+            "touch": 14,
+            "break": 5,
+            "total": 409
           },
           "availableRegions": [
             "jp"
@@ -187872,14 +187856,14 @@
           "level": "13+",
           "internalLevel": 13.7,
           "version": "MAGiCAL",
-          "noteDesigner": null,
+          "noteDesigner": "サファ太",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 253,
+            "hold": 34,
+            "slide": 65,
+            "touch": 4,
+            "break": 33,
+            "total": 389
           },
           "availableRegions": [
             "jp"
@@ -187891,7 +187875,7 @@
       "id": 2027,
       "title": "Flare",
       "artist": "Aut0＆ILusMin feat.羊羊",
-      "bpm": null,
+      "bpm": 83,
       "category": "maimai",
       "isLocked": true,
       "charts": [
@@ -187903,12 +187887,12 @@
           "version": "MAGiCAL",
           "noteDesigner": "-",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 123,
+            "hold": 13,
+            "slide": 3,
+            "touch": 11,
+            "break": 4,
+            "total": 154
           },
           "availableRegions": [
             "jp"
@@ -187922,12 +187906,12 @@
           "version": "MAGiCAL",
           "noteDesigner": "-",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 255,
+            "hold": 8,
+            "slide": 12,
+            "touch": 13,
+            "break": 2,
+            "total": 290
           },
           "availableRegions": [
             "jp"
@@ -187939,14 +187923,14 @@
           "level": "10",
           "internalLevel": 10.5,
           "version": "MAGiCAL",
-          "noteDesigner": null,
+          "noteDesigner": "けんけん法師",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 235,
+            "hold": 26,
+            "slide": 23,
+            "touch": 7,
+            "break": 14,
+            "total": 305
           },
           "availableRegions": [
             "jp"
@@ -187958,14 +187942,14 @@
           "level": "13+",
           "internalLevel": 13.7,
           "version": "MAGiCAL",
-          "noteDesigner": null,
+          "noteDesigner": "はっぴー",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 184,
+            "hold": 14,
+            "slide": 94,
+            "touch": 3,
+            "break": 25,
+            "total": 320
           },
           "availableRegions": [
             "jp"
@@ -187977,7 +187961,7 @@
       "id": 2028,
       "title": "Asthenosphere",
       "artist": "溝口ゆうま（Yuma.Mizo） feat. 大瀬良あい",
-      "bpm": null,
+      "bpm": 184,
       "category": "maimai",
       "isLocked": true,
       "charts": [
@@ -187989,12 +187973,12 @@
           "version": "MAGiCAL",
           "noteDesigner": "-",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 178,
+            "hold": 17,
+            "slide": 4,
+            "touch": 7,
+            "break": 7,
+            "total": 213
           },
           "availableRegions": [
             "jp"
@@ -188008,12 +187992,12 @@
           "version": "MAGiCAL",
           "noteDesigner": "-",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 289,
+            "hold": 17,
+            "slide": 11,
+            "touch": 23,
+            "break": 4,
+            "total": 344
           },
           "availableRegions": [
             "jp"
@@ -188025,14 +188009,14 @@
           "level": "11+",
           "internalLevel": 11.8,
           "version": "MAGiCAL",
-          "noteDesigner": null,
+          "noteDesigner": "せめんともり",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 392,
+            "hold": 47,
+            "slide": 35,
+            "touch": 17,
+            "break": 69,
+            "total": 560
           },
           "availableRegions": [
             "jp"
@@ -188044,14 +188028,14 @@
           "level": "13+",
           "internalLevel": 13.9,
           "version": "MAGiCAL",
-          "noteDesigner": null,
+          "noteDesigner": "発光ビーバー",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 550,
+            "hold": 28,
+            "slide": 83,
+            "touch": 50,
+            "break": 44,
+            "total": 755
           },
           "availableRegions": [
             "jp"
