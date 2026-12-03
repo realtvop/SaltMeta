@@ -3870,6 +3870,7 @@
           "version": "FESTiVAL",
           "regionVersionOverride": {
             "intl": "FESTiVAL PLUS",
+            "us": "FESTiVAL PLUS",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "-",
@@ -3896,6 +3897,7 @@
           "version": "FESTiVAL",
           "regionVersionOverride": {
             "intl": "FESTiVAL PLUS",
+            "us": "FESTiVAL PLUS",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "-",
@@ -3922,6 +3924,7 @@
           "version": "FESTiVAL",
           "regionVersionOverride": {
             "intl": "FESTiVAL PLUS",
+            "us": "FESTiVAL PLUS",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "翠楼屋",
@@ -3948,6 +3951,7 @@
           "version": "FESTiVAL",
           "regionVersionOverride": {
             "intl": "FESTiVAL PLUS",
+            "us": "FESTiVAL PLUS",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "舞舞10年ズ ～ファイナル～",
@@ -76303,7 +76307,6 @@
           "level": "6",
           "internalLevel": 6,
           "version": "Splash",
-          "regionVersionOverride": {},
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 48,
@@ -76324,7 +76327,6 @@
           "level": "8",
           "internalLevel": 8,
           "version": "Splash",
-          "regionVersionOverride": {},
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 96,
@@ -76345,7 +76347,6 @@
           "level": "10",
           "internalLevel": 10,
           "version": "Splash",
-          "regionVersionOverride": {},
           "noteDesigner": "(無し)",
           "noteCounts": {
             "tap": 0,
@@ -76366,7 +76367,6 @@
           "level": "12",
           "internalLevel": 12,
           "version": "Splash",
-          "regionVersionOverride": {},
           "noteDesigner": "(無し)",
           "noteCounts": {
             "tap": 0,
@@ -96008,6 +96008,7 @@
           "version": "Splash",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -96034,6 +96035,7 @@
           "version": "Splash",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -96060,6 +96062,7 @@
           "version": "Splash",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "華火職人",
@@ -96086,6 +96089,7 @@
           "version": "Splash",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "サファ太",
@@ -98826,6 +98830,7 @@
           "version": "Splash PLUS",
           "regionVersionOverride": {
             "intl": "Splash",
+            "us": "Splash",
             "cn": "舞萌DX 2021"
           },
           "noteDesigner": "-",
@@ -98852,6 +98857,7 @@
           "version": "Splash PLUS",
           "regionVersionOverride": {
             "intl": "Splash",
+            "us": "Splash",
             "cn": "舞萌DX 2021"
           },
           "noteDesigner": "-",
@@ -98878,6 +98884,7 @@
           "version": "Splash PLUS",
           "regionVersionOverride": {
             "intl": "Splash",
+            "us": "Splash",
             "cn": "舞萌DX 2021"
           },
           "noteDesigner": "サファ太",
@@ -98904,6 +98911,7 @@
           "version": "Splash PLUS",
           "regionVersionOverride": {
             "intl": "Splash",
+            "us": "Splash",
             "cn": "舞萌DX 2021"
           },
           "noteDesigner": "サファ太 vs -ZONE- SaFaRi",
@@ -106843,6 +106851,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "Splash PLUS",
+            "us": "Splash PLUS",
             "cn": "舞萌DX 2022"
           },
           "noteDesigner": "-",
@@ -106869,6 +106878,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "Splash PLUS",
+            "us": "Splash PLUS",
             "cn": "舞萌DX 2022"
           },
           "noteDesigner": "-",
@@ -106895,6 +106905,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "Splash PLUS",
+            "us": "Splash PLUS",
             "cn": "舞萌DX 2022"
           },
           "noteDesigner": "サファ太",
@@ -106921,6 +106932,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "Splash PLUS",
+            "us": "Splash PLUS",
             "cn": "舞萌DX 2022"
           },
           "noteDesigner": "ぴちネコ",
@@ -111949,6 +111961,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -111975,6 +111988,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -112001,6 +112015,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "翠楼屋",
@@ -112027,6 +112042,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "小鳥遊さん",
@@ -115300,6 +115316,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -115326,6 +115343,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -115352,6 +115370,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "隅田川星人",
@@ -115378,6 +115397,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "シチミヘルツ",
@@ -115421,6 +115441,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -115447,6 +115468,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -115473,6 +115495,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "隅田川星人",
@@ -115499,6 +115522,7 @@
           "version": "UNiVERSE",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "はっぴー",
@@ -117676,6 +117700,7 @@
           "version": "UNiVERSE PLUS",
           "regionVersionOverride": {
             "intl": "UNiVERSE",
+            "us": "UNiVERSE",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "-",
@@ -117702,6 +117727,7 @@
           "version": "UNiVERSE PLUS",
           "regionVersionOverride": {
             "intl": "UNiVERSE",
+            "us": "UNiVERSE",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "-",
@@ -117728,6 +117754,7 @@
           "version": "UNiVERSE PLUS",
           "regionVersionOverride": {
             "intl": "UNiVERSE",
+            "us": "UNiVERSE",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "はっぴー",
@@ -117754,6 +117781,7 @@
           "version": "UNiVERSE PLUS",
           "regionVersionOverride": {
             "intl": "UNiVERSE",
+            "us": "UNiVERSE",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "Jack & はっぴー vs からめる & ぐるん",
@@ -118918,6 +118946,7 @@
           "version": "UNiVERSE PLUS",
           "regionVersionOverride": {
             "intl": "UNiVERSE",
+            "us": "UNiVERSE",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "-",
@@ -118944,6 +118973,7 @@
           "version": "UNiVERSE PLUS",
           "regionVersionOverride": {
             "intl": "UNiVERSE",
+            "us": "UNiVERSE",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "-",
@@ -118970,6 +119000,7 @@
           "version": "UNiVERSE PLUS",
           "regionVersionOverride": {
             "intl": "UNiVERSE",
+            "us": "UNiVERSE",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "隅田川星人",
@@ -118996,6 +119027,7 @@
           "version": "UNiVERSE PLUS",
           "regionVersionOverride": {
             "intl": "UNiVERSE",
+            "us": "UNiVERSE",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "隅田川星人",
@@ -123024,6 +123056,7 @@
           "version": "UNiVERSE PLUS",
           "regionVersionOverride": {
             "intl": "UNiVERSE",
+            "us": "UNiVERSE",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "-",
@@ -123050,6 +123083,7 @@
           "version": "UNiVERSE PLUS",
           "regionVersionOverride": {
             "intl": "UNiVERSE",
+            "us": "UNiVERSE",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "-",
@@ -123076,6 +123110,7 @@
           "version": "UNiVERSE PLUS",
           "regionVersionOverride": {
             "intl": "UNiVERSE",
+            "us": "UNiVERSE",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "Jack",
@@ -123102,6 +123137,7 @@
           "version": "UNiVERSE PLUS",
           "regionVersionOverride": {
             "intl": "UNiVERSE",
+            "us": "UNiVERSE",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "小鳥遊チミ",
@@ -128932,6 +128968,7 @@
           "version": "FESTiVAL",
           "regionVersionOverride": {
             "intl": "FESTiVAL PLUS",
+            "us": "FESTiVAL PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -128958,6 +128995,7 @@
           "version": "FESTiVAL",
           "regionVersionOverride": {
             "intl": "FESTiVAL PLUS",
+            "us": "FESTiVAL PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -128984,6 +129022,7 @@
           "version": "FESTiVAL",
           "regionVersionOverride": {
             "intl": "FESTiVAL PLUS",
+            "us": "FESTiVAL PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "小鳥遊さん",
@@ -129010,6 +129049,7 @@
           "version": "FESTiVAL",
           "regionVersionOverride": {
             "intl": "FESTiVAL PLUS",
+            "us": "FESTiVAL PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "うさぎランドリー",
@@ -135338,6 +135378,7 @@
           "version": "FESTiVAL PLUS",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2024"
           },
           "noteDesigner": "-",
@@ -135364,6 +135405,7 @@
           "version": "FESTiVAL PLUS",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2024"
           },
           "noteDesigner": "-",
@@ -135390,6 +135432,7 @@
           "version": "FESTiVAL PLUS",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2024"
           },
           "noteDesigner": "みそかつ侍",
@@ -135416,6 +135459,7 @@
           "version": "FESTiVAL PLUS",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2024"
           },
           "noteDesigner": "サファ太 vs -ZONE- SaFaRi",
@@ -137360,6 +137404,7 @@
           "version": "FESTiVAL PLUS",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "-",
@@ -137386,6 +137431,7 @@
           "version": "FESTiVAL PLUS",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "-",
@@ -137412,6 +137458,7 @@
           "version": "FESTiVAL PLUS",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "翠楼屋",
@@ -137438,6 +137485,7 @@
           "version": "FESTiVAL PLUS",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "じゃこレモン",
@@ -137488,6 +137536,7 @@
           "version": "FESTiVAL PLUS",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "-",
@@ -137514,6 +137563,7 @@
           "version": "FESTiVAL PLUS",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "-",
@@ -137540,6 +137590,7 @@
           "version": "FESTiVAL PLUS",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "カマボコ君",
@@ -137566,6 +137617,7 @@
           "version": "FESTiVAL PLUS",
           "regionVersionOverride": {
             "intl": "FESTiVAL",
+            "us": "FESTiVAL",
             "cn": "舞萌DX 2023"
           },
           "noteDesigner": "ロシェ@ペンギン",
@@ -143484,6 +143536,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "FESTiVAL PLUS",
+            "us": "FESTiVAL PLUS",
             "cn": "舞萌DX 2024"
           },
           "noteDesigner": "-",
@@ -143510,6 +143563,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "FESTiVAL PLUS",
+            "us": "FESTiVAL PLUS",
             "cn": "舞萌DX 2024"
           },
           "noteDesigner": "-",
@@ -143536,6 +143590,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "FESTiVAL PLUS",
+            "us": "FESTiVAL PLUS",
             "cn": "舞萌DX 2024"
           },
           "noteDesigner": "はっぴー",
@@ -143562,6 +143617,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "FESTiVAL PLUS",
+            "us": "FESTiVAL PLUS",
             "cn": "舞萌DX 2024"
           },
           "noteDesigner": "鳩サファzhel",
@@ -148673,6 +148729,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -148699,6 +148756,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -148725,6 +148783,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "鳩ホルダー",
@@ -148751,6 +148810,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "Luxizhel",
@@ -148794,6 +148854,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -148820,6 +148881,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -148846,6 +148908,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "Luxizhel",
@@ -148872,6 +148935,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "りんご Full Set",
@@ -148917,6 +148981,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -148943,6 +149008,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -148969,6 +149035,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "サファ太",
@@ -148995,6 +149062,7 @@
           "version": "BUDDiES",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "はっぴー",
@@ -151229,6 +151297,7 @@
           "version": "BUDDiES PLUS",
           "regionVersionOverride": {
             "intl": "BUDDiES",
+            "us": "BUDDiES",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -151255,6 +151324,7 @@
           "version": "BUDDiES PLUS",
           "regionVersionOverride": {
             "intl": "BUDDiES",
+            "us": "BUDDiES",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -151281,6 +151351,7 @@
           "version": "BUDDiES PLUS",
           "regionVersionOverride": {
             "intl": "BUDDiES",
+            "us": "BUDDiES",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "ロシェ@ペンギン",
@@ -151307,6 +151378,7 @@
           "version": "BUDDiES PLUS",
           "regionVersionOverride": {
             "intl": "BUDDiES",
+            "us": "BUDDiES",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "BELiZHEL",
@@ -158210,6 +158282,7 @@
           "version": "PRiSM",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -158236,6 +158309,7 @@
           "version": "PRiSM",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -158262,6 +158336,7 @@
           "version": "PRiSM",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "ロシェ@ペンギン",
@@ -158288,6 +158363,7 @@
           "version": "PRiSM",
           "regionVersionOverride": {
             "intl": "BUDDiES PLUS",
+            "us": "BUDDiES PLUS",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "The Dove",
@@ -167062,6 +167138,7 @@
           "version": "PRiSM PLUS",
           "regionVersionOverride": {
             "intl": "PRiSM",
+            "us": "PRiSM",
             "cn": "舞萌DX 2026"
           },
           "noteDesigner": "-",
@@ -167088,6 +167165,7 @@
           "version": "PRiSM PLUS",
           "regionVersionOverride": {
             "intl": "PRiSM",
+            "us": "PRiSM",
             "cn": "舞萌DX 2026"
           },
           "noteDesigner": "-",
@@ -167114,6 +167192,7 @@
           "version": "PRiSM PLUS",
           "regionVersionOverride": {
             "intl": "PRiSM",
+            "us": "PRiSM",
             "cn": "舞萌DX 2026"
           },
           "noteDesigner": "鳩ホルダー",
@@ -167140,6 +167219,7 @@
           "version": "PRiSM PLUS",
           "regionVersionOverride": {
             "intl": "PRiSM",
+            "us": "PRiSM",
             "cn": "舞萌DX 2026"
           },
           "noteDesigner": "Luxizhel",
@@ -174395,7 +174475,8 @@
           "internalLevel": 6,
           "version": "CiRCLE",
           "regionVersionOverride": {
-            "intl": "PRiSM PLUS"
+            "intl": "PRiSM PLUS",
+            "us": "PRiSM PLUS"
           },
           "noteDesigner": "-",
           "noteCounts": {
@@ -174419,7 +174500,8 @@
           "internalLevel": 9,
           "version": "CiRCLE",
           "regionVersionOverride": {
-            "intl": "PRiSM PLUS"
+            "intl": "PRiSM PLUS",
+            "us": "PRiSM PLUS"
           },
           "noteDesigner": "-",
           "noteCounts": {
@@ -174443,7 +174525,8 @@
           "internalLevel": 13.2,
           "version": "CiRCLE",
           "regionVersionOverride": {
-            "intl": "PRiSM PLUS"
+            "intl": "PRiSM PLUS",
+            "us": "PRiSM PLUS"
           },
           "noteDesigner": "ロシェ@ペンギン",
           "noteCounts": {
@@ -174467,7 +174550,8 @@
           "internalLevel": 14.8,
           "version": "CiRCLE",
           "regionVersionOverride": {
-            "intl": "PRiSM PLUS"
+            "intl": "PRiSM PLUS",
+            "us": "PRiSM PLUS"
           },
           "noteDesigner": "Safari",
           "noteCounts": {
@@ -181260,7 +181344,8 @@
           "internalLevel": 5,
           "version": "CiRCLE PLUS",
           "regionVersionOverride": {
-            "intl": "CiRCLE"
+            "intl": "CiRCLE",
+            "us": "CiRCLE"
           },
           "noteDesigner": "-",
           "noteCounts": {
@@ -181284,7 +181369,8 @@
           "internalLevel": 8.8,
           "version": "CiRCLE PLUS",
           "regionVersionOverride": {
-            "intl": "CiRCLE"
+            "intl": "CiRCLE",
+            "us": "CiRCLE"
           },
           "noteDesigner": "-",
           "noteCounts": {
@@ -181308,7 +181394,8 @@
           "internalLevel": 12.9,
           "version": "CiRCLE PLUS",
           "regionVersionOverride": {
-            "intl": "CiRCLE"
+            "intl": "CiRCLE",
+            "us": "CiRCLE"
           },
           "noteDesigner": "ロシェ@ペンギン",
           "noteCounts": {
@@ -181332,7 +181419,8 @@
           "internalLevel": 14.7,
           "version": "CiRCLE PLUS",
           "regionVersionOverride": {
-            "intl": "CiRCLE"
+            "intl": "CiRCLE",
+            "us": "CiRCLE"
           },
           "noteDesigner": "BELiZHEL",
           "noteCounts": {
@@ -182548,7 +182636,8 @@
           "internalLevel": 5,
           "version": "CiRCLE PLUS",
           "regionVersionOverride": {
-            "intl": "CiRCLE"
+            "intl": "CiRCLE",
+            "us": "CiRCLE"
           },
           "noteDesigner": "-",
           "noteCounts": {
@@ -182572,7 +182661,8 @@
           "internalLevel": 7.8,
           "version": "CiRCLE PLUS",
           "regionVersionOverride": {
-            "intl": "CiRCLE"
+            "intl": "CiRCLE",
+            "us": "CiRCLE"
           },
           "noteDesigner": "-",
           "noteCounts": {
@@ -182596,7 +182686,8 @@
           "internalLevel": 11.5,
           "version": "CiRCLE PLUS",
           "regionVersionOverride": {
-            "intl": "CiRCLE"
+            "intl": "CiRCLE",
+            "us": "CiRCLE"
           },
           "noteDesigner": "Luxizhel",
           "noteCounts": {
@@ -182620,7 +182711,8 @@
           "internalLevel": 14.3,
           "version": "CiRCLE PLUS",
           "regionVersionOverride": {
-            "intl": "CiRCLE"
+            "intl": "CiRCLE",
+            "us": "CiRCLE"
           },
           "noteDesigner": "サファ太",
           "noteCounts": {
@@ -187562,7 +187654,8 @@
           "internalLevel": 6,
           "version": null,
           "regionVersionOverride": {
-            "intl": "CiRCLE PLUS"
+            "intl": "CiRCLE PLUS",
+            "us": "CiRCLE PLUS"
           },
           "noteDesigner": "-",
           "noteCounts": {
@@ -187586,7 +187679,8 @@
           "internalLevel": 7.9,
           "version": null,
           "regionVersionOverride": {
-            "intl": "CiRCLE PLUS"
+            "intl": "CiRCLE PLUS",
+            "us": "CiRCLE PLUS"
           },
           "noteDesigner": "-",
           "noteCounts": {
@@ -187610,7 +187704,8 @@
           "internalLevel": 12.6,
           "version": null,
           "regionVersionOverride": {
-            "intl": "CiRCLE PLUS"
+            "intl": "CiRCLE PLUS",
+            "us": "CiRCLE PLUS"
           },
           "noteDesigner": "サファ太",
           "noteCounts": {
@@ -187634,7 +187729,8 @@
           "internalLevel": 14.8,
           "version": null,
           "regionVersionOverride": {
-            "intl": "CiRCLE PLUS"
+            "intl": "CiRCLE PLUS",
+            "us": "CiRCLE PLUS"
           },
           "noteDesigner": "LuxizheLemon",
           "noteCounts": {
@@ -187669,6 +187765,7 @@
           "version": "MAGiCAL",
           "regionVersionOverride": {
             "intl": "CiRCLE PLUS",
+            "us": "CiRCLE PLUS",
             "cn": "舞萌DX 2026"
           },
           "noteDesigner": "-",
@@ -187695,6 +187792,7 @@
           "version": "MAGiCAL",
           "regionVersionOverride": {
             "intl": "CiRCLE PLUS",
+            "us": "CiRCLE PLUS",
             "cn": "舞萌DX 2026"
           },
           "noteDesigner": "-",
@@ -187721,6 +187819,7 @@
           "version": "MAGiCAL",
           "regionVersionOverride": {
             "intl": "CiRCLE PLUS",
+            "us": "CiRCLE PLUS",
             "cn": "舞萌DX 2026"
           },
           "noteDesigner": "アマリリス",
@@ -187747,6 +187846,7 @@
           "version": "MAGiCAL",
           "regionVersionOverride": {
             "intl": "CiRCLE PLUS",
+            "us": "CiRCLE PLUS",
             "cn": "舞萌DX 2026"
           },
           "noteDesigner": "lynx magical symphony",
