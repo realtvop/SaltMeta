@@ -125161,6 +125161,16 @@
               "level": "3",
               "internalLevel": 3,
               "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "3",
+              "internalLevel": 3,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
+              "level": "3",
+              "internalLevel": 3,
+              "version": "CiRCLE PLUS"
             }
           }
         },
@@ -125178,6 +125188,16 @@
           },
           "regions": {
             "jp": {
+              "level": "6",
+              "internalLevel": 6,
+              "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "6",
+              "internalLevel": 6,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
               "level": "6",
               "internalLevel": 6,
               "version": "CiRCLE PLUS"
@@ -125201,6 +125221,16 @@
               "level": "10",
               "internalLevel": 10,
               "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "10",
+              "internalLevel": 10,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
+              "level": "10",
+              "internalLevel": 10,
+              "version": "CiRCLE PLUS"
             }
           }
         },
@@ -125218,6 +125248,16 @@
           },
           "regions": {
             "jp": {
+              "level": "13",
+              "internalLevel": 13.4,
+              "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "13",
+              "internalLevel": 13.4,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
               "level": "13",
               "internalLevel": 13.4,
               "version": "CiRCLE PLUS"
@@ -414399,6 +414439,16 @@
               "level": "3",
               "internalLevel": 3,
               "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "3",
+              "internalLevel": 3,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
+              "level": "3",
+              "internalLevel": 3,
+              "version": "CiRCLE PLUS"
             }
           }
         },
@@ -414416,6 +414466,16 @@
           },
           "regions": {
             "jp": {
+              "level": "7+",
+              "internalLevel": 7.7,
+              "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "7+",
+              "internalLevel": 7.7,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
               "level": "7+",
               "internalLevel": 7.7,
               "version": "CiRCLE PLUS"
@@ -414439,6 +414499,16 @@
               "level": "11",
               "internalLevel": 11.4,
               "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "11",
+              "internalLevel": 11.4,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
+              "level": "11",
+              "internalLevel": 11.4,
+              "version": "CiRCLE PLUS"
             }
           }
         },
@@ -414456,6 +414526,16 @@
           },
           "regions": {
             "jp": {
+              "level": "13",
+              "internalLevel": 13.2,
+              "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "13",
+              "internalLevel": 13.2,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
               "level": "13",
               "internalLevel": 13.2,
               "version": "CiRCLE PLUS"
@@ -418789,6 +418869,16 @@
               "level": "5",
               "internalLevel": 5,
               "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "5",
+              "internalLevel": 5,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
+              "level": "5",
+              "internalLevel": 5,
+              "version": "CiRCLE PLUS"
             }
           }
         },
@@ -418806,6 +418896,16 @@
           },
           "regions": {
             "jp": {
+              "level": "7+",
+              "internalLevel": 7.7,
+              "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "7+",
+              "internalLevel": 7.7,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
               "level": "7+",
               "internalLevel": 7.7,
               "version": "CiRCLE PLUS"
@@ -418829,6 +418929,16 @@
               "level": "11",
               "internalLevel": 11,
               "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "11",
+              "internalLevel": 11,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
+              "level": "11",
+              "internalLevel": 11,
+              "version": "CiRCLE PLUS"
             }
           }
         },
@@ -418846,6 +418956,16 @@
           },
           "regions": {
             "jp": {
+              "level": "13+",
+              "internalLevel": 13.9,
+              "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "13+",
+              "internalLevel": 13.9,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
               "level": "13+",
               "internalLevel": 13.9,
               "version": "CiRCLE PLUS"
@@ -418879,6 +418999,16 @@
               "level": "3",
               "internalLevel": 3,
               "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "3",
+              "internalLevel": 3,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
+              "level": "3",
+              "internalLevel": 3,
+              "version": "CiRCLE PLUS"
             }
           }
         },
@@ -418896,6 +419026,16 @@
           },
           "regions": {
             "jp": {
+              "level": "6",
+              "internalLevel": 6,
+              "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "6",
+              "internalLevel": 6,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
               "level": "6",
               "internalLevel": 6,
               "version": "CiRCLE PLUS"
@@ -418919,6 +419059,16 @@
               "level": "9+",
               "internalLevel": 9.7,
               "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "9+",
+              "internalLevel": 9.7,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
+              "level": "9+",
+              "internalLevel": 9.7,
+              "version": "CiRCLE PLUS"
             }
           }
         },
@@ -418936,6 +419086,16 @@
           },
           "regions": {
             "jp": {
+              "level": "12+",
+              "internalLevel": 12.9,
+              "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "12+",
+              "internalLevel": 12.9,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
               "level": "12+",
               "internalLevel": 12.9,
               "version": "CiRCLE PLUS"
@@ -418969,6 +419129,16 @@
               "level": "2",
               "internalLevel": 2,
               "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "2",
+              "internalLevel": 2,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
+              "level": "2",
+              "internalLevel": 2,
+              "version": "CiRCLE PLUS"
             }
           }
         },
@@ -418986,6 +419156,16 @@
           },
           "regions": {
             "jp": {
+              "level": "6",
+              "internalLevel": 6,
+              "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "6",
+              "internalLevel": 6,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
               "level": "6",
               "internalLevel": 6,
               "version": "CiRCLE PLUS"
@@ -419009,6 +419189,16 @@
               "level": "10",
               "internalLevel": 10,
               "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "10",
+              "internalLevel": 10,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
+              "level": "10",
+              "internalLevel": 10,
+              "version": "CiRCLE PLUS"
             }
           }
         },
@@ -419026,6 +419216,16 @@
           },
           "regions": {
             "jp": {
+              "level": "13+",
+              "internalLevel": 13.6,
+              "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "13+",
+              "internalLevel": 13.6,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
               "level": "13+",
               "internalLevel": 13.6,
               "version": "CiRCLE PLUS"
@@ -419059,6 +419259,16 @@
               "level": "3",
               "internalLevel": 3,
               "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "3",
+              "internalLevel": 3,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
+              "level": "3",
+              "internalLevel": 3,
+              "version": "CiRCLE PLUS"
             }
           }
         },
@@ -419076,6 +419286,16 @@
           },
           "regions": {
             "jp": {
+              "level": "7",
+              "internalLevel": 7,
+              "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "7",
+              "internalLevel": 7,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
               "level": "7",
               "internalLevel": 7,
               "version": "CiRCLE PLUS"
@@ -419099,6 +419319,16 @@
               "level": "10+",
               "internalLevel": 10.6,
               "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "10+",
+              "internalLevel": 10.6,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
+              "level": "10+",
+              "internalLevel": 10.6,
+              "version": "CiRCLE PLUS"
             }
           }
         },
@@ -419116,6 +419346,16 @@
           },
           "regions": {
             "jp": {
+              "level": "13",
+              "internalLevel": 13.3,
+              "version": "CiRCLE PLUS"
+            },
+            "intl": {
+              "level": "13",
+              "internalLevel": 13.3,
+              "version": "CiRCLE PLUS"
+            },
+            "us": {
               "level": "13",
               "internalLevel": 13.3,
               "version": "CiRCLE PLUS"
@@ -420466,7 +420706,7 @@
       "artist": "igel",
       "bpm": 280,
       "category": "maimai",
-      "isLocked": true,
+      "isLocked": false,
       "charts": [
         {
           "type": "dx",
@@ -421026,7 +421266,7 @@
       "id": 2029,
       "title": "Unfollow",
       "artist": "Maozon feat. MOMONADY",
-      "bpm": null,
+      "bpm": 174,
       "category": "maimai",
       "isLocked": true,
       "charts": [
@@ -421035,12 +421275,12 @@
           "difficulty": 0,
           "noteDesigner": "-",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 172,
+            "hold": 8,
+            "slide": 6,
+            "touch": 14,
+            "break": 8,
+            "total": 208
           },
           "regions": {
             "jp": {
@@ -421055,12 +421295,12 @@
           "difficulty": 1,
           "noteDesigner": "-",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 279,
+            "hold": 16,
+            "slide": 7,
+            "touch": 22,
+            "break": 4,
+            "total": 328
           },
           "regions": {
             "jp": {
@@ -421073,14 +421313,14 @@
         {
           "type": "dx",
           "difficulty": 2,
-          "noteDesigner": null,
+          "noteDesigner": "サファ太",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 292,
+            "hold": 61,
+            "slide": 39,
+            "touch": 21,
+            "break": 32,
+            "total": 445
           },
           "regions": {
             "jp": {
@@ -421093,14 +421333,14 @@
         {
           "type": "dx",
           "difficulty": 3,
-          "noteDesigner": null,
+          "noteDesigner": "Luxizhel",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 540,
+            "hold": 74,
+            "slide": 97,
+            "touch": 64,
+            "break": 41,
+            "total": 816
           },
           "regions": {
             "jp": {
@@ -421118,7 +421358,7 @@
       "artist": "USAO feat.光吉猛修",
       "bpm": 210,
       "category": "オンゲキ＆CHUNITHM",
-      "isLocked": true,
+      "isLocked": false,
       "charts": [
         {
           "type": "dx",
@@ -421208,7 +421448,7 @@
       "artist": "Blacklolita",
       "bpm": 150,
       "category": "オンゲキ＆CHUNITHM",
-      "isLocked": true,
+      "isLocked": false,
       "charts": [
         {
           "type": "dx",
@@ -422528,7 +422768,7 @@
       "artist": "DJ Myosuke & Gram",
       "bpm": 202,
       "category": "ゲーム＆バラエティ",
-      "isLocked": true,
+      "isLocked": false,
       "charts": [
         {
           "type": "dx",

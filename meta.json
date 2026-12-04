@@ -52918,7 +52918,9 @@
             "total": 176
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -52937,7 +52939,9 @@
             "total": 306
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -52956,7 +52960,9 @@
             "total": 479
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -52975,7 +52981,9 @@
             "total": 782
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -182943,7 +182951,9 @@
             "total": 199
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -182962,7 +182972,9 @@
             "total": 325
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -182981,7 +182993,9 @@
             "total": 516
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -183000,7 +183014,9 @@
             "total": 766
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         }
       ]
@@ -186193,7 +186209,9 @@
             "total": 274
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186212,7 +186230,9 @@
             "total": 394
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186231,7 +186251,9 @@
             "total": 629
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186250,7 +186272,9 @@
             "total": 1032
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         }
       ]
@@ -186279,7 +186303,9 @@
             "total": 175
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186298,7 +186324,9 @@
             "total": 274
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186317,7 +186345,9 @@
             "total": 389
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186336,7 +186366,9 @@
             "total": 649
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         }
       ]
@@ -186365,7 +186397,9 @@
             "total": 160
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186384,7 +186418,9 @@
             "total": 315
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186403,7 +186439,9 @@
             "total": 477
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186422,7 +186460,9 @@
             "total": 864
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         }
       ]
@@ -186451,7 +186491,9 @@
             "total": 193
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186470,7 +186512,9 @@
             "total": 344
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186489,7 +186533,9 @@
             "total": 451
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186508,7 +186554,9 @@
             "total": 743
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         }
       ]
@@ -187755,7 +187803,7 @@
       "artist": "igel",
       "bpm": 280,
       "category": "maimai",
-      "isLocked": true,
+      "isLocked": false,
       "charts": [
         {
           "type": "dx",
@@ -188147,7 +188195,7 @@
       "id": 2029,
       "title": "Unfollow",
       "artist": "Maozon feat. MOMONADY",
-      "bpm": null,
+      "bpm": 174,
       "category": "maimai",
       "isLocked": true,
       "charts": [
@@ -188159,12 +188207,12 @@
           "version": "MAGiCAL",
           "noteDesigner": "-",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 172,
+            "hold": 8,
+            "slide": 6,
+            "touch": 14,
+            "break": 8,
+            "total": 208
           },
           "availableRegions": [
             "jp"
@@ -188178,12 +188226,12 @@
           "version": "MAGiCAL",
           "noteDesigner": "-",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 279,
+            "hold": 16,
+            "slide": 7,
+            "touch": 22,
+            "break": 4,
+            "total": 328
           },
           "availableRegions": [
             "jp"
@@ -188195,14 +188243,14 @@
           "level": "12",
           "internalLevel": 12,
           "version": "MAGiCAL",
-          "noteDesigner": null,
+          "noteDesigner": "サファ太",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 292,
+            "hold": 61,
+            "slide": 39,
+            "touch": 21,
+            "break": 32,
+            "total": 445
           },
           "availableRegions": [
             "jp"
@@ -188214,14 +188262,14 @@
           "level": "14",
           "internalLevel": 14.2,
           "version": "MAGiCAL",
-          "noteDesigner": null,
+          "noteDesigner": "Luxizhel",
           "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
+            "tap": 540,
+            "hold": 74,
+            "slide": 97,
+            "touch": 64,
+            "break": 41,
+            "total": 816
           },
           "availableRegions": [
             "jp"
@@ -188235,7 +188283,7 @@
       "artist": "USAO feat.光吉猛修",
       "bpm": 210,
       "category": "オンゲキ＆CHUNITHM",
-      "isLocked": true,
+      "isLocked": false,
       "charts": [
         {
           "type": "dx",
@@ -188321,7 +188369,7 @@
       "artist": "Blacklolita",
       "bpm": 150,
       "category": "オンゲキ＆CHUNITHM",
-      "isLocked": true,
+      "isLocked": false,
       "charts": [
         {
           "type": "dx",
@@ -189582,7 +189630,7 @@
       "artist": "DJ Myosuke & Gram",
       "bpm": 202,
       "category": "ゲーム＆バラエティ",
-      "isLocked": true,
+      "isLocked": false,
       "charts": [
         {
           "type": "dx",
