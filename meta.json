@@ -22013,7 +22013,9 @@
             "total": 119
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -22032,7 +22034,9 @@
             "total": 210
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -22051,7 +22055,9 @@
             "total": 316
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -22070,7 +22076,9 @@
             "total": 521
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -58421,92 +58429,6 @@
       ]
     },
     {
-      "id": 676,
-      "title": "好き！雪！本気マジック",
-      "artist": "Mitchie M",
-      "bpm": 167,
-      "category": "niconico＆ボーカロイド",
-      "isLocked": false,
-      "charts": [
-        {
-          "type": "sd",
-          "difficulty": 0,
-          "level": "4",
-          "internalLevel": 4,
-          "version": "MiLK",
-          "noteDesigner": "-",
-          "noteCounts": {
-            "tap": 186,
-            "hold": 8,
-            "slide": 9,
-            "touch": null,
-            "break": 2,
-            "total": 205
-          },
-          "availableRegions": [
-            "jp"
-          ]
-        },
-        {
-          "type": "sd",
-          "difficulty": 1,
-          "level": "8",
-          "internalLevel": 8,
-          "version": "MiLK",
-          "noteDesigner": "-",
-          "noteCounts": {
-            "tap": 349,
-            "hold": 21,
-            "slide": 21,
-            "touch": null,
-            "break": 4,
-            "total": 395
-          },
-          "availableRegions": [
-            "jp"
-          ]
-        },
-        {
-          "type": "sd",
-          "difficulty": 2,
-          "level": "11",
-          "internalLevel": 11,
-          "version": "MiLK",
-          "noteDesigner": "はっぴー",
-          "noteCounts": {
-            "tap": 416,
-            "hold": 65,
-            "slide": 31,
-            "touch": null,
-            "break": 12,
-            "total": 524
-          },
-          "availableRegions": [
-            "jp"
-          ]
-        },
-        {
-          "type": "sd",
-          "difficulty": 3,
-          "level": "12",
-          "internalLevel": 12.5,
-          "version": "MiLK",
-          "noteDesigner": "はっぴー",
-          "noteCounts": {
-            "tap": 494,
-            "hold": 53,
-            "slide": 122,
-            "touch": null,
-            "break": 17,
-            "total": 686
-          },
-          "availableRegions": [
-            "jp"
-          ]
-        }
-      ]
-    },
-    {
       "id": 677,
       "title": "スターナイトスノウ",
       "artist": "n-buna × Orangestar",
@@ -59250,7 +59172,6 @@
             "total": 212
           },
           "availableRegions": [
-            "jp",
             "intl",
             "cn"
           ]
@@ -59258,8 +59179,8 @@
         {
           "type": "sd",
           "difficulty": 1,
-          "level": "7+",
-          "internalLevel": 7.9,
+          "level": "7",
+          "internalLevel": 7.2,
           "version": "MiLK",
           "regionVersionOverride": {
             "cn": "maimai MiLK"
@@ -59274,7 +59195,6 @@
             "total": 274
           },
           "availableRegions": [
-            "jp",
             "intl",
             "cn"
           ]
@@ -59298,7 +59218,6 @@
             "total": 443
           },
           "availableRegions": [
-            "jp",
             "intl",
             "cn"
           ]
@@ -59322,7 +59241,6 @@
             "total": 682
           },
           "availableRegions": [
-            "jp",
             "intl",
             "cn"
           ]
@@ -96021,10 +95939,8 @@
           "difficulty": 0,
           "level": "4",
           "internalLevel": 4,
-          "version": "Splash",
+          "version": "FESTiVAL",
           "regionVersionOverride": {
-            "intl": "FESTiVAL",
-            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -96037,7 +95953,6 @@
             "total": 101
           },
           "availableRegions": [
-            "jp",
             "intl",
             "us",
             "cn"
@@ -96048,10 +95963,8 @@
           "difficulty": 1,
           "level": "6",
           "internalLevel": 6,
-          "version": "Splash",
+          "version": "FESTiVAL",
           "regionVersionOverride": {
-            "intl": "FESTiVAL",
-            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -96064,7 +95977,6 @@
             "total": 189
           },
           "availableRegions": [
-            "jp",
             "intl",
             "us",
             "cn"
@@ -96075,10 +95987,8 @@
           "difficulty": 2,
           "level": "10",
           "internalLevel": 10,
-          "version": "Splash",
+          "version": "FESTiVAL",
           "regionVersionOverride": {
-            "intl": "FESTiVAL",
-            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "華火職人",
@@ -96091,7 +96001,6 @@
             "total": 369
           },
           "availableRegions": [
-            "jp",
             "intl",
             "us",
             "cn"
@@ -96102,10 +96011,8 @@
           "difficulty": 3,
           "level": "13",
           "internalLevel": 13.2,
-          "version": "Splash",
+          "version": "FESTiVAL",
           "regionVersionOverride": {
-            "intl": "FESTiVAL",
-            "us": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "サファ太",
@@ -96118,7 +96025,6 @@
             "total": 548
           },
           "availableRegions": [
-            "jp",
             "intl",
             "us",
             "cn"
@@ -98474,9 +98380,8 @@
           "difficulty": 0,
           "level": "2",
           "internalLevel": 2,
-          "version": "Splash",
+          "version": "FESTiVAL",
           "regionVersionOverride": {
-            "intl": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -98489,7 +98394,6 @@
             "total": 91
           },
           "availableRegions": [
-            "jp",
             "intl",
             "cn"
           ]
@@ -98499,9 +98403,8 @@
           "difficulty": 1,
           "level": "5",
           "internalLevel": 5,
-          "version": "Splash",
+          "version": "FESTiVAL",
           "regionVersionOverride": {
-            "intl": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "-",
@@ -98514,7 +98417,6 @@
             "total": 177
           },
           "availableRegions": [
-            "jp",
             "intl",
             "cn"
           ]
@@ -98524,9 +98426,8 @@
           "difficulty": 2,
           "level": "9",
           "internalLevel": 9,
-          "version": "Splash",
+          "version": "FESTiVAL",
           "regionVersionOverride": {
-            "intl": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "Jack",
@@ -98539,7 +98440,6 @@
             "total": 210
           },
           "availableRegions": [
-            "jp",
             "intl",
             "cn"
           ]
@@ -98549,9 +98449,8 @@
           "difficulty": 3,
           "level": "12+",
           "internalLevel": 12.8,
-          "version": "Splash",
+          "version": "FESTiVAL",
           "regionVersionOverride": {
-            "intl": "FESTiVAL",
             "cn": "舞萌DX 2025"
           },
           "noteDesigner": "はっぴー",
@@ -98564,7 +98463,6 @@
             "total": 432
           },
           "availableRegions": [
-            "jp",
             "intl",
             "cn"
           ]
@@ -103532,7 +103430,6 @@
             "total": 139
           },
           "availableRegions": [
-            "jp",
             "intl",
             "cn"
           ]
@@ -103556,7 +103453,6 @@
             "total": 286
           },
           "availableRegions": [
-            "jp",
             "intl",
             "cn"
           ]
@@ -103580,7 +103476,6 @@
             "total": 534
           },
           "availableRegions": [
-            "jp",
             "intl",
             "cn"
           ]
@@ -103604,7 +103499,6 @@
             "total": 844
           },
           "availableRegions": [
-            "jp",
             "intl",
             "cn"
           ]
@@ -186610,7 +186504,9 @@
             "total": 208
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186629,7 +186525,9 @@
             "total": 347
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186648,7 +186546,9 @@
             "total": 515
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         },
         {
@@ -186667,7 +186567,9 @@
             "total": 1111
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         }
       ]
@@ -190172,7 +190074,7 @@
       "artist": "Blacklolita",
       "bpm": 200,
       "category": "ゲーム＆バラエティ",
-      "isLocked": true,
+      "isLocked": false,
       "charts": [
         {
           "type": "dx",
@@ -190258,7 +190160,7 @@
       "artist": "xi",
       "bpm": 186,
       "category": "ゲーム＆バラエティ",
-      "isLocked": true,
+      "isLocked": false,
       "charts": [
         {
           "type": "dx",
@@ -192371,7 +192273,9 @@
             "total": null
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         }
       ]
@@ -193830,7 +193734,9 @@
             "total": null
           },
           "availableRegions": [
-            "jp"
+            "jp",
+            "intl",
+            "us"
           ]
         }
       ]
