@@ -166,7 +166,7 @@
       "version": "MAGiCAL",
       "word": "",
       "releaseDate": "2026-09-17",
-      "cnVerOverride": null
+      "cnVerOverride": 2027
     }
   ],
   "musics": [
@@ -13649,6 +13649,9 @@
           "level": "3",
           "internalLevel": 3,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 147,
@@ -13661,7 +13664,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -13670,6 +13674,9 @@
           "level": "6",
           "internalLevel": 6,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 262,
@@ -13682,7 +13689,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -13691,6 +13699,9 @@
           "level": "9+",
           "internalLevel": 9.7,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "サファ太",
           "noteCounts": {
             "tap": 186,
@@ -13703,7 +13714,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -13712,6 +13724,9 @@
           "level": "13",
           "internalLevel": 13,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "まぐランド",
           "noteCounts": {
             "tap": 457,
@@ -13724,7 +13739,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -95941,7 +95957,7 @@
           "internalLevel": 4,
           "version": "FESTiVAL",
           "regionVersionOverride": {
-            "cn": "舞萌DX 2025"
+            "cn": "Splash"
           },
           "noteDesigner": "-",
           "noteCounts": {
@@ -95965,7 +95981,7 @@
           "internalLevel": 6,
           "version": "FESTiVAL",
           "regionVersionOverride": {
-            "cn": "舞萌DX 2025"
+            "cn": "Splash"
           },
           "noteDesigner": "-",
           "noteCounts": {
@@ -95989,7 +96005,7 @@
           "internalLevel": 10,
           "version": "FESTiVAL",
           "regionVersionOverride": {
-            "cn": "舞萌DX 2025"
+            "cn": "Splash"
           },
           "noteDesigner": "華火職人",
           "noteCounts": {
@@ -96013,7 +96029,7 @@
           "internalLevel": 13.2,
           "version": "FESTiVAL",
           "regionVersionOverride": {
-            "cn": "舞萌DX 2025"
+            "cn": "Splash"
           },
           "noteDesigner": "サファ太",
           "noteCounts": {
@@ -98382,7 +98398,7 @@
           "internalLevel": 2,
           "version": "FESTiVAL",
           "regionVersionOverride": {
-            "cn": "舞萌DX 2025"
+            "cn": "Splash"
           },
           "noteDesigner": "-",
           "noteCounts": {
@@ -98405,7 +98421,7 @@
           "internalLevel": 5,
           "version": "FESTiVAL",
           "regionVersionOverride": {
-            "cn": "舞萌DX 2025"
+            "cn": "Splash"
           },
           "noteDesigner": "-",
           "noteCounts": {
@@ -98428,7 +98444,7 @@
           "internalLevel": 9,
           "version": "FESTiVAL",
           "regionVersionOverride": {
-            "cn": "舞萌DX 2025"
+            "cn": "Splash"
           },
           "noteDesigner": "Jack",
           "noteCounts": {
@@ -98451,7 +98467,7 @@
           "internalLevel": 12.8,
           "version": "FESTiVAL",
           "regionVersionOverride": {
-            "cn": "舞萌DX 2025"
+            "cn": "Splash"
           },
           "noteDesigner": "はっぴー",
           "noteCounts": {
@@ -145684,7 +145700,7 @@
           "difficulty": 0,
           "level": "4",
           "internalLevel": 4,
-          "version": "舞萌DX 2024",
+          "version": "BUDDiES",
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 184,
@@ -145702,8 +145718,8 @@
           "type": "dx",
           "difficulty": 1,
           "level": "7+",
-          "internalLevel": 7.8,
-          "version": "舞萌DX 2024",
+          "internalLevel": 7.6,
+          "version": "BUDDiES",
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 294,
@@ -145721,8 +145737,8 @@
           "type": "dx",
           "difficulty": 2,
           "level": "10",
-          "internalLevel": 10.5,
-          "version": "舞萌DX 2024",
+          "internalLevel": 10,
+          "version": "BUDDiES",
           "noteDesigner": "はっぴー",
           "noteCounts": {
             "tap": 440,
@@ -145741,7 +145757,7 @@
           "difficulty": 3,
           "level": "12+",
           "internalLevel": 12.8,
-          "version": "舞萌DX 2024",
+          "version": "BUDDiES",
           "noteDesigner": "はっぴー",
           "noteCounts": {
             "tap": 569,
@@ -173932,6 +173948,9 @@
           "level": "4",
           "internalLevel": 4,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 223,
@@ -173944,7 +173963,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -173953,6 +173973,9 @@
           "level": "7+",
           "internalLevel": 7.8,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 337,
@@ -173965,7 +173988,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -173974,6 +173998,9 @@
           "level": "11",
           "internalLevel": 11,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "サファ太",
           "noteCounts": {
             "tap": 418,
@@ -173986,7 +174013,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -173995,6 +174023,9 @@
           "level": "13+",
           "internalLevel": 13.7,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "はっぴー",
           "noteCounts": {
             "tap": 661,
@@ -174007,7 +174038,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ],
@@ -174031,6 +174063,9 @@
           "level": "5",
           "internalLevel": 5,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 227,
@@ -174043,7 +174078,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -174052,6 +174088,9 @@
           "level": "8",
           "internalLevel": 8.5,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 319,
@@ -174064,7 +174103,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -174073,6 +174113,9 @@
           "level": "11+",
           "internalLevel": 11.7,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "Jack",
           "noteCounts": {
             "tap": 365,
@@ -174085,7 +174128,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -174094,6 +174138,9 @@
           "level": "13+",
           "internalLevel": 13.9,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "サファ太",
           "noteCounts": {
             "tap": 737,
@@ -174106,10 +174153,17 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
-      ]
+      ],
+      "aliases": {
+        "cn": [
+          "魔法潘",
+          "卡牌福瑞"
+        ]
+      }
     },
     {
       "id": 1882,
@@ -174125,6 +174179,9 @@
           "level": "6",
           "internalLevel": 6,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 258,
@@ -174137,7 +174194,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -174146,6 +174204,9 @@
           "level": "8",
           "internalLevel": 8,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 264,
@@ -174158,7 +174219,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -174167,6 +174229,9 @@
           "level": "12+",
           "internalLevel": 12.7,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "はっぴー",
           "noteCounts": {
             "tap": 434,
@@ -174179,7 +174244,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -174188,6 +174254,9 @@
           "level": "14",
           "internalLevel": 14.2,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "ぴちネコ",
           "noteCounts": {
             "tap": 498,
@@ -174200,7 +174269,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -175739,6 +175809,9 @@
           "level": "4",
           "internalLevel": 4,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 196,
@@ -175751,7 +175824,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -175760,6 +175834,9 @@
           "level": "7+",
           "internalLevel": 7.8,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 345,
@@ -175772,7 +175849,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -175781,6 +175859,9 @@
           "level": "11",
           "internalLevel": 11.2,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "ロシェ@ペンギン",
           "noteCounts": {
             "tap": 438,
@@ -175793,7 +175874,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -175802,6 +175884,9 @@
           "level": "13+",
           "internalLevel": 13.9,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "Luxizhel & 鳩ホルダー",
           "noteCounts": {
             "tap": 782,
@@ -175814,7 +175899,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -175833,6 +175919,9 @@
           "level": "6",
           "internalLevel": 6,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 229,
@@ -175845,7 +175934,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -175854,6 +175944,9 @@
           "level": "9",
           "internalLevel": 9,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 389,
@@ -175866,7 +175959,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -175875,6 +175969,9 @@
           "level": "12+",
           "internalLevel": 12.8,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "サファ太",
           "noteCounts": {
             "tap": 470,
@@ -175887,7 +175984,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -175896,6 +175994,9 @@
           "level": "14",
           "internalLevel": 14.2,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "はっぴー",
           "noteCounts": {
             "tap": 593,
@@ -175908,7 +176009,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -176397,6 +176499,9 @@
           "level": "4",
           "internalLevel": 4,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 172,
@@ -176409,7 +176514,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176418,6 +176524,9 @@
           "level": "7",
           "internalLevel": 7.2,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 258,
@@ -176430,7 +176539,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176439,6 +176549,9 @@
           "level": "10+",
           "internalLevel": 10.7,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "Luxizhel",
           "noteCounts": {
             "tap": 326,
@@ -176451,7 +176564,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176460,6 +176574,9 @@
           "level": "12",
           "internalLevel": 12.2,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "緑風 犬三郎",
           "noteCounts": {
             "tap": 566,
@@ -176472,7 +176589,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176481,6 +176599,9 @@
           "level": "14",
           "internalLevel": 14.1,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "はっぴー",
           "noteCounts": {
             "tap": 706,
@@ -176493,13 +176614,15 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ],
       "aliases": {
         "cn": [
-          "银行不妙曲"
+          "银行不妙曲",
+          "不欢迎学校"
         ]
       }
     },
@@ -176517,6 +176640,9 @@
           "level": "3",
           "internalLevel": 3,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 88,
@@ -176529,7 +176655,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176538,6 +176665,9 @@
           "level": "6",
           "internalLevel": 6,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 169,
@@ -176550,7 +176680,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176559,6 +176690,9 @@
           "level": "10",
           "internalLevel": 10.2,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "はっぴー",
           "noteCounts": {
             "tap": 235,
@@ -176571,7 +176705,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176580,6 +176715,9 @@
           "level": "13",
           "internalLevel": 13,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "アマリリス",
           "noteCounts": {
             "tap": 333,
@@ -176592,7 +176730,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -176611,6 +176750,9 @@
           "level": "3",
           "internalLevel": 3,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 141,
@@ -176623,7 +176765,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176632,6 +176775,9 @@
           "level": "7",
           "internalLevel": 7.5,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 296,
@@ -176644,7 +176790,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176653,6 +176800,9 @@
           "level": "9+",
           "internalLevel": 9.8,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "Luxizhel",
           "noteCounts": {
             "tap": 269,
@@ -176665,7 +176815,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176674,6 +176825,9 @@
           "level": "13",
           "internalLevel": 13.3,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "ロシェ@ペンギン",
           "noteCounts": {
             "tap": 457,
@@ -176686,7 +176840,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -176705,6 +176860,9 @@
           "level": "2",
           "internalLevel": 2,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 134,
@@ -176717,7 +176875,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176726,6 +176885,9 @@
           "level": "6",
           "internalLevel": 6,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 207,
@@ -176738,7 +176900,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176747,6 +176910,9 @@
           "level": "10",
           "internalLevel": 10.2,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "サファ太",
           "noteCounts": {
             "tap": 237,
@@ -176759,7 +176925,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176768,6 +176935,9 @@
           "level": "13+",
           "internalLevel": 13.6,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "はっぴー",
           "noteCounts": {
             "tap": 326,
@@ -176780,7 +176950,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -176885,6 +177056,9 @@
           "level": "1",
           "internalLevel": 1,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 84,
@@ -176896,7 +177070,8 @@
           },
           "availableRegions": [
             "jp",
-            "intl"
+            "intl",
+            "cn"
           ]
         },
         {
@@ -176905,6 +177080,9 @@
           "level": "6",
           "internalLevel": 6,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 181,
@@ -176916,7 +177094,8 @@
           },
           "availableRegions": [
             "jp",
-            "intl"
+            "intl",
+            "cn"
           ]
         },
         {
@@ -176925,6 +177104,9 @@
           "level": "9+",
           "internalLevel": 9.7,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "Luxizhel",
           "noteCounts": {
             "tap": 214,
@@ -176936,7 +177118,8 @@
           },
           "availableRegions": [
             "jp",
-            "intl"
+            "intl",
+            "cn"
           ]
         },
         {
@@ -176945,6 +177128,9 @@
           "level": "13",
           "internalLevel": 13,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "じゃこレモン",
           "noteCounts": {
             "tap": 336,
@@ -176956,7 +177142,8 @@
           },
           "availableRegions": [
             "jp",
-            "intl"
+            "intl",
+            "cn"
           ]
         }
       ]
@@ -176975,6 +177162,9 @@
           "level": "3",
           "internalLevel": 3,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 141,
@@ -176987,7 +177177,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -176996,6 +177187,9 @@
           "level": "6",
           "internalLevel": 6,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 233,
@@ -177008,7 +177202,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177017,6 +177212,9 @@
           "level": "10",
           "internalLevel": 10.2,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "ロシェ@ペンギン",
           "noteCounts": {
             "tap": 281,
@@ -177029,7 +177227,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177038,6 +177237,9 @@
           "level": "13",
           "internalLevel": 13.4,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "Luxizhel",
           "noteCounts": {
             "tap": 572,
@@ -177050,7 +177252,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -177069,6 +177272,9 @@
           "level": "3",
           "internalLevel": 3,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 123,
@@ -177081,7 +177287,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177090,6 +177297,9 @@
           "level": "6",
           "internalLevel": 6,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 202,
@@ -177102,7 +177312,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177111,6 +177322,9 @@
           "level": "10+",
           "internalLevel": 10.7,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "Jack",
           "noteCounts": {
             "tap": 330,
@@ -177123,7 +177337,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177132,6 +177347,9 @@
           "level": "11+",
           "internalLevel": 11.8,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "緑風 犬三郎",
           "noteCounts": {
             "tap": 344,
@@ -177144,7 +177362,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177153,6 +177372,9 @@
           "level": "13",
           "internalLevel": 13.4,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "カマボコ君",
           "noteCounts": {
             "tap": 439,
@@ -177165,13 +177387,15 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ],
       "aliases": {
         "cn": [
-          "视奸"
+          "视奸",
+          "monitoring"
         ]
       }
     },
@@ -177189,6 +177413,9 @@
           "level": "4",
           "internalLevel": 4,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 218,
@@ -177201,7 +177428,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177210,6 +177438,9 @@
           "level": "7",
           "internalLevel": 7,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 320,
@@ -177222,7 +177453,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177231,6 +177463,9 @@
           "level": "10+",
           "internalLevel": 10.8,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "サファ太",
           "noteCounts": {
             "tap": 346,
@@ -177243,7 +177478,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177252,6 +177488,9 @@
           "level": "12",
           "internalLevel": 12,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "緑風 犬三郎",
           "noteCounts": {
             "tap": 545,
@@ -177264,7 +177503,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177273,6 +177513,9 @@
           "level": "13+",
           "internalLevel": 13.7,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "Luxizhel",
           "noteCounts": {
             "tap": 618,
@@ -177285,13 +177528,15 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ],
       "aliases": {
         "cn": [
-          "俄罗斯方块"
+          "俄罗斯方块",
+          "tetoris"
         ]
       }
     },
@@ -177403,6 +177648,9 @@
           "level": "4",
           "internalLevel": 4,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 135,
@@ -177415,7 +177663,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177424,6 +177673,9 @@
           "level": "7",
           "internalLevel": 7.2,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 262,
@@ -177436,7 +177688,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177445,6 +177698,9 @@
           "level": "10+",
           "internalLevel": 10.8,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "Luxizhel",
           "noteCounts": {
             "tap": 330,
@@ -177457,7 +177713,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177466,6 +177723,9 @@
           "level": "13",
           "internalLevel": 13.1,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "Jack",
           "noteCounts": {
             "tap": 481,
@@ -177478,7 +177738,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -177497,6 +177758,9 @@
           "level": "3",
           "internalLevel": 3,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 172,
@@ -177509,7 +177773,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177518,6 +177783,9 @@
           "level": "7+",
           "internalLevel": 7.7,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 262,
@@ -177530,7 +177798,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177539,6 +177808,9 @@
           "level": "11+",
           "internalLevel": 11.8,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "サファ太",
           "noteCounts": {
             "tap": 294,
@@ -177551,7 +177823,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177560,6 +177833,9 @@
           "level": "14",
           "internalLevel": 14.2,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "Luxizhel vs サファ太",
           "noteCounts": {
             "tap": 629,
@@ -177572,7 +177848,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -177591,6 +177868,9 @@
           "level": "6",
           "internalLevel": 6,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 278,
@@ -177603,7 +177883,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177612,6 +177893,9 @@
           "level": "8",
           "internalLevel": 8,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 340,
@@ -177624,7 +177908,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177633,6 +177918,9 @@
           "level": "12+",
           "internalLevel": 12.7,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "Luxizhel",
           "noteCounts": {
             "tap": 506,
@@ -177645,7 +177933,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -177654,6 +177943,9 @@
           "level": "14",
           "internalLevel": 14.3,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "サファ太",
           "noteCounts": {
             "tap": 585,
@@ -177666,7 +177958,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -180821,6 +181114,9 @@
           "level": "4",
           "internalLevel": 4,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 162,
@@ -180833,7 +181129,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -180842,6 +181139,9 @@
           "level": "7+",
           "internalLevel": 7.7,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 356,
@@ -180854,7 +181154,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -180863,6 +181164,9 @@
           "level": "10",
           "internalLevel": 10,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "はっぴー",
           "noteCounts": {
             "tap": 359,
@@ -180875,7 +181179,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         },
         {
@@ -180884,6 +181189,9 @@
           "level": "12+",
           "internalLevel": 12.9,
           "version": "CiRCLE",
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": "サファ太",
           "noteCounts": {
             "tap": 530,
@@ -180896,13 +181204,15 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ],
       "aliases": {
         "cn": [
-          "科学"
+          "科学",
+          "science"
         ]
       }
     },
@@ -190421,42 +190731,6 @@
       }
     },
     {
-      "id": 100022,
-      "title": "[蔵]In Chaos",
-      "artist": "Hiro「Crackin’DJ」",
-      "bpm": null,
-      "category": "宴会場",
-      "isLocked": false,
-      "charts": [
-        {
-          "type": "utage",
-          "difficulty": 10,
-          "level": "14+?",
-          "internalLevel": 0,
-          "version": "舞萌DX 2024",
-          "noteDesigner": null,
-          "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
-          },
-          "availableRegions": [
-            "cn"
-          ]
-        }
-      ],
-      "aliases": {
-        "cn": [
-          "[蔵]in chaos",
-          "宴超市",
-          "藏超市"
-        ]
-      }
-    },
-    {
       "id": 100199,
       "title": "[蛸]チルノのパーフェクトさんすう教室",
       "artist": "ARM＋夕野ヨシミ(IOSYS)feat. miko",
@@ -190555,7 +190829,9 @@
           "level": "【蛸】",
           "internalLevel": 12.6,
           "version": null,
-          "regionVersionOverride": {},
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": null,
           "noteCounts": {
             "tap": null,
@@ -190568,7 +190844,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -191630,75 +191907,6 @@
       }
     },
     {
-      "id": 110606,
-      "title": "[右]The wheel to the right",
-      "artist": "Sampling Masters MEGA",
-      "bpm": null,
-      "category": "宴会場",
-      "isLocked": false,
-      "charts": [
-        {
-          "type": "utage",
-          "difficulty": 10,
-          "level": "14+?",
-          "internalLevel": 0,
-          "version": "舞萌DX 2024",
-          "noteDesigner": null,
-          "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
-          },
-          "availableRegions": [
-            "cn"
-          ]
-        }
-      ],
-      "aliases": {
-        "cn": [
-          "[右]the wheel to the right",
-          "宴电锯人"
-        ]
-      }
-    },
-    {
-      "id": 110631,
-      "title": "[逆]KING is BACK!!",
-      "artist": "A-One",
-      "bpm": null,
-      "category": "宴会場",
-      "isLocked": false,
-      "charts": [
-        {
-          "type": "utage",
-          "difficulty": 10,
-          "level": "13+?",
-          "internalLevel": 0,
-          "version": "舞萌DX 2024",
-          "noteDesigner": null,
-          "noteCounts": {
-            "tap": null,
-            "hold": null,
-            "slide": null,
-            "touch": null,
-            "break": null,
-            "total": null
-          },
-          "availableRegions": [
-            "cn"
-          ]
-        }
-      ],
-      "aliases": {
-        "cn": [
-          "[逆]king is back!!"
-        ]
-      }
-    },
-    {
       "id": 110647,
       "title": "[協]エイリアンエイリアン",
       "artist": "ナユタン星人",
@@ -192755,7 +192963,9 @@
           "level": "【餡】",
           "internalLevel": 12.6,
           "version": null,
-          "regionVersionOverride": {},
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": null,
           "noteCounts": {
             "tap": null,
@@ -192768,7 +192978,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -193059,7 +193270,9 @@
           "level": "【奏】",
           "internalLevel": 13,
           "version": null,
-          "regionVersionOverride": {},
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": null,
           "noteCounts": {
             "tap": null,
@@ -193072,7 +193285,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -193091,7 +193305,9 @@
           "level": "【音】",
           "internalLevel": 13.6,
           "version": null,
-          "regionVersionOverride": {},
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": null,
           "noteCounts": {
             "tap": null,
@@ -193104,7 +193320,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
@@ -193591,7 +193808,9 @@
           "level": "【耐】",
           "internalLevel": 13,
           "version": null,
-          "regionVersionOverride": {},
+          "regionVersionOverride": {
+            "cn": "舞萌DX 2027"
+          },
           "noteDesigner": null,
           "noteCounts": {
             "tap": null,
@@ -193604,7 +193823,8 @@
           "availableRegions": [
             "jp",
             "intl",
-            "us"
+            "us",
+            "cn"
           ]
         }
       ]
