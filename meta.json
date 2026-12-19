@@ -95960,9 +95960,6 @@
           "level": "4",
           "internalLevel": 4,
           "version": "FESTiVAL",
-          "regionVersionOverride": {
-            "cn": "Splash"
-          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 78,
@@ -95974,8 +95971,7 @@
           },
           "availableRegions": [
             "intl",
-            "us",
-            "cn"
+            "us"
           ]
         },
         {
@@ -95984,9 +95980,6 @@
           "level": "6",
           "internalLevel": 6,
           "version": "FESTiVAL",
-          "regionVersionOverride": {
-            "cn": "Splash"
-          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 134,
@@ -95998,8 +95991,7 @@
           },
           "availableRegions": [
             "intl",
-            "us",
-            "cn"
+            "us"
           ]
         },
         {
@@ -96008,9 +96000,6 @@
           "level": "10",
           "internalLevel": 10,
           "version": "FESTiVAL",
-          "regionVersionOverride": {
-            "cn": "Splash"
-          },
           "noteDesigner": "華火職人",
           "noteCounts": {
             "tap": 222,
@@ -96022,8 +96011,7 @@
           },
           "availableRegions": [
             "intl",
-            "us",
-            "cn"
+            "us"
           ]
         },
         {
@@ -96032,9 +96020,6 @@
           "level": "13",
           "internalLevel": 13.2,
           "version": "FESTiVAL",
-          "regionVersionOverride": {
-            "cn": "Splash"
-          },
           "noteDesigner": "サファ太",
           "noteCounts": {
             "tap": 368,
@@ -96046,8 +96031,7 @@
           },
           "availableRegions": [
             "intl",
-            "us",
-            "cn"
+            "us"
           ]
         }
       ],
@@ -98401,9 +98385,6 @@
           "level": "2",
           "internalLevel": 2,
           "version": "FESTiVAL",
-          "regionVersionOverride": {
-            "cn": "Splash"
-          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 68,
@@ -98414,8 +98395,7 @@
             "total": 91
           },
           "availableRegions": [
-            "intl",
-            "cn"
+            "intl"
           ]
         },
         {
@@ -98424,9 +98404,6 @@
           "level": "5",
           "internalLevel": 5,
           "version": "FESTiVAL",
-          "regionVersionOverride": {
-            "cn": "Splash"
-          },
           "noteDesigner": "-",
           "noteCounts": {
             "tap": 140,
@@ -98437,8 +98414,7 @@
             "total": 177
           },
           "availableRegions": [
-            "intl",
-            "cn"
+            "intl"
           ]
         },
         {
@@ -98447,9 +98423,6 @@
           "level": "9",
           "internalLevel": 9,
           "version": "FESTiVAL",
-          "regionVersionOverride": {
-            "cn": "Splash"
-          },
           "noteDesigner": "Jack",
           "noteCounts": {
             "tap": 101,
@@ -98460,8 +98433,7 @@
             "total": 210
           },
           "availableRegions": [
-            "intl",
-            "cn"
+            "intl"
           ]
         },
         {
@@ -98470,9 +98442,6 @@
           "level": "12+",
           "internalLevel": 12.8,
           "version": "FESTiVAL",
-          "regionVersionOverride": {
-            "cn": "Splash"
-          },
           "noteDesigner": "はっぴー",
           "noteCounts": {
             "tap": 289,
@@ -98483,8 +98452,7 @@
             "total": 432
           },
           "availableRegions": [
-            "intl",
-            "cn"
+            "intl"
           ]
         }
       ],
@@ -174304,6 +174272,7 @@
       "aliases": {
         "cn": [
           "殿ッ！？ご乱心！？",
+          "乱心",
           "殿乱心",
           "大人!?您疯了吗？"
         ]

@@ -222507,11 +222507,6 @@
               "level": "4",
               "internalLevel": 4,
               "version": "FESTiVAL"
-            },
-            "cn": {
-              "level": "4",
-              "internalLevel": 4,
-              "version": "Splash"
             }
           }
         },
@@ -222537,11 +222532,6 @@
               "level": "6",
               "internalLevel": 6,
               "version": "FESTiVAL"
-            },
-            "cn": {
-              "level": "6",
-              "internalLevel": 6,
-              "version": "Splash"
             }
           }
         },
@@ -222567,11 +222557,6 @@
               "level": "10",
               "internalLevel": 10,
               "version": "FESTiVAL"
-            },
-            "cn": {
-              "level": "10",
-              "internalLevel": 10,
-              "version": "Splash"
             }
           }
         },
@@ -222597,11 +222582,6 @@
               "level": "13",
               "internalLevel": 13.2,
               "version": "FESTiVAL"
-            },
-            "cn": {
-              "level": "13",
-              "internalLevel": 13.2,
-              "version": "Splash"
             }
           }
         }
@@ -227955,11 +227935,6 @@
               "level": "2",
               "internalLevel": 2,
               "version": "FESTiVAL"
-            },
-            "cn": {
-              "level": "2",
-              "internalLevel": 2,
-              "version": "Splash"
             }
           }
         },
@@ -227980,11 +227955,6 @@
               "level": "5",
               "internalLevel": 5,
               "version": "FESTiVAL"
-            },
-            "cn": {
-              "level": "5",
-              "internalLevel": 5,
-              "version": "Splash"
             }
           }
         },
@@ -228005,11 +227975,6 @@
               "level": "9",
               "internalLevel": 9,
               "version": "FESTiVAL"
-            },
-            "cn": {
-              "level": "9",
-              "internalLevel": 9,
-              "version": "Splash"
             }
           }
         },
@@ -228030,11 +227995,6 @@
               "level": "12+",
               "internalLevel": 12.8,
               "version": "FESTiVAL"
-            },
-            "cn": {
-              "level": "12+",
-              "internalLevel": 12.8,
-              "version": "Splash"
             }
           }
         }
@@ -402349,6 +402309,7 @@
       "aliases": {
         "cn": [
           "殿ッ！？ご乱心！？",
+          "乱心",
           "殿乱心",
           "大人!?您疯了吗？"
         ]
