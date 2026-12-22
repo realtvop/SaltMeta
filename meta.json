@@ -188792,6 +188792,350 @@
       ]
     },
     {
+      "id": 2042,
+      "title": "メッちゅう殴打",
+      "artist": "STEAKA feat.山田じぇみ子",
+      "bpm": 178,
+      "category": "オンゲキ＆CHUNITHM",
+      "isLocked": false,
+      "charts": [
+        {
+          "type": "dx",
+          "difficulty": 0,
+          "level": "3",
+          "internalLevel": 3,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 154,
+            "hold": 8,
+            "slide": 8,
+            "touch": 14,
+            "break": 6,
+            "total": 190
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 1,
+          "level": "6",
+          "internalLevel": 6,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 276,
+            "hold": 12,
+            "slide": 10,
+            "touch": 24,
+            "break": 4,
+            "total": 326
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 2,
+          "level": "11",
+          "internalLevel": 11,
+          "version": "MAGiCAL",
+          "noteDesigner": "サファ太",
+          "noteCounts": {
+            "tap": 397,
+            "hold": 70,
+            "slide": 36,
+            "touch": 14,
+            "break": 65,
+            "total": 582
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 3,
+          "level": "13+",
+          "internalLevel": 13.7,
+          "version": "MAGiCAL",
+          "noteDesigner": "アマリリス",
+          "noteCounts": {
+            "tap": 743,
+            "hold": 62,
+            "slide": 70,
+            "touch": 36,
+            "break": 68,
+            "total": 979
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2043,
+      "title": "Elusive Enforcer",
+      "artist": "K-forest vs. Reku Mochizuki",
+      "bpm": 185,
+      "category": "オンゲキ＆CHUNITHM",
+      "isLocked": true,
+      "charts": [
+        {
+          "type": "dx",
+          "difficulty": 0,
+          "level": "4",
+          "internalLevel": 4,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 192,
+            "hold": 19,
+            "slide": 4,
+            "touch": 11,
+            "break": 4,
+            "total": 230
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 1,
+          "level": "8",
+          "internalLevel": 8,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 345,
+            "hold": 16,
+            "slide": 8,
+            "touch": 24,
+            "break": 6,
+            "total": 399
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 2,
+          "level": "11+",
+          "internalLevel": 11.8,
+          "version": "MAGiCAL",
+          "noteDesigner": "サファ太",
+          "noteCounts": {
+            "tap": 393,
+            "hold": 50,
+            "slide": 43,
+            "touch": 22,
+            "break": 39,
+            "total": 547
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 3,
+          "level": "13+",
+          "internalLevel": 13.9,
+          "version": "MAGiCAL",
+          "noteDesigner": "Jack",
+          "noteCounts": {
+            "tap": 631,
+            "hold": 82,
+            "slide": 126,
+            "touch": 93,
+            "break": 67,
+            "total": 999
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2044,
+      "title": "うたかたのせかいで",
+      "artist": "DJ Raisei vs. Setca. feat.nayuta",
+      "bpm": 216,
+      "category": "オンゲキ＆CHUNITHM",
+      "isLocked": true,
+      "charts": [
+        {
+          "type": "dx",
+          "difficulty": 0,
+          "level": "5",
+          "internalLevel": 5,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 242,
+            "hold": 13,
+            "slide": 11,
+            "touch": 15,
+            "break": 5,
+            "total": 286
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 1,
+          "level": "8+",
+          "internalLevel": 8.8,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 405,
+            "hold": 17,
+            "slide": 17,
+            "touch": 27,
+            "break": 4,
+            "total": 470
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 2,
+          "level": "12",
+          "internalLevel": 12.4,
+          "version": "MAGiCAL",
+          "noteDesigner": "けんけん法師",
+          "noteCounts": {
+            "tap": 511,
+            "hold": 55,
+            "slide": 55,
+            "touch": 34,
+            "break": 34,
+            "total": 689
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 3,
+          "level": "14",
+          "internalLevel": 14.1,
+          "version": "MAGiCAL",
+          "noteDesigner": "発光ビーバー",
+          "noteCounts": {
+            "tap": 595,
+            "hold": 60,
+            "slide": 125,
+            "touch": 98,
+            "break": 61,
+            "total": 939
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2045,
+      "title": "ガチ恋ラビリンス",
+      "artist": "森羅万象",
+      "bpm": 213,
+      "category": "オンゲキ＆CHUNITHM",
+      "isLocked": true,
+      "charts": [
+        {
+          "type": "dx",
+          "difficulty": 0,
+          "level": "4",
+          "internalLevel": 4,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 201,
+            "hold": 22,
+            "slide": 6,
+            "touch": 7,
+            "break": 14,
+            "total": 250
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 1,
+          "level": "7",
+          "internalLevel": 7.5,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 339,
+            "hold": 18,
+            "slide": 5,
+            "touch": 26,
+            "break": 16,
+            "total": 404
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 2,
+          "level": "11+",
+          "internalLevel": 11.9,
+          "version": "MAGiCAL",
+          "noteDesigner": "サファ太",
+          "noteCounts": {
+            "tap": 465,
+            "hold": 75,
+            "slide": 32,
+            "touch": 27,
+            "break": 57,
+            "total": 656
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 3,
+          "level": "13+",
+          "internalLevel": 13.8,
+          "version": "MAGiCAL",
+          "noteDesigner": "けんけん法師",
+          "noteCounts": {
+            "tap": 576,
+            "hold": 53,
+            "slide": 122,
+            "touch": 63,
+            "break": 91,
+            "total": 905
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
       "id": 2047,
       "title": "ごはん食べヨ",
       "artist": "Mega Shinnosuke",
@@ -190053,6 +190397,350 @@
       ]
     },
     {
+      "id": 2062,
+      "title": "物語たる迄",
+      "artist": "Mono. feat. るる",
+      "bpm": 204,
+      "category": "niconico＆ボーカロイド",
+      "isLocked": false,
+      "charts": [
+        {
+          "type": "dx",
+          "difficulty": 0,
+          "level": "4",
+          "internalLevel": 4,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 225,
+            "hold": 10,
+            "slide": 4,
+            "touch": 12,
+            "break": 4,
+            "total": 255
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 1,
+          "level": "8",
+          "internalLevel": 8,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 345,
+            "hold": 25,
+            "slide": 6,
+            "touch": 13,
+            "break": 5,
+            "total": 394
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 2,
+          "level": "11",
+          "internalLevel": 11.5,
+          "version": "MAGiCAL",
+          "noteDesigner": "Jack",
+          "noteCounts": {
+            "tap": 369,
+            "hold": 70,
+            "slide": 82,
+            "touch": 24,
+            "break": 31,
+            "total": 576
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 3,
+          "level": "13+",
+          "internalLevel": 13.7,
+          "version": "MAGiCAL",
+          "noteDesigner": "発光ビーバー",
+          "noteCounts": {
+            "tap": 539,
+            "hold": 38,
+            "slide": 108,
+            "touch": 86,
+            "break": 41,
+            "total": 812
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2063,
+      "title": "Nefilim",
+      "artist": "MokoP",
+      "bpm": 126,
+      "category": "niconico＆ボーカロイド",
+      "isLocked": false,
+      "charts": [
+        {
+          "type": "dx",
+          "difficulty": 0,
+          "level": "2",
+          "internalLevel": 2,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 131,
+            "hold": 10,
+            "slide": 4,
+            "touch": 8,
+            "break": 4,
+            "total": 157
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 1,
+          "level": "6",
+          "internalLevel": 6,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 193,
+            "hold": 12,
+            "slide": 6,
+            "touch": 24,
+            "break": 12,
+            "total": 247
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 2,
+          "level": "10",
+          "internalLevel": 10.5,
+          "version": "MAGiCAL",
+          "noteDesigner": "サファ太",
+          "noteCounts": {
+            "tap": 247,
+            "hold": 74,
+            "slide": 25,
+            "touch": 47,
+            "break": 37,
+            "total": 430
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 3,
+          "level": "13",
+          "internalLevel": 13.2,
+          "version": "MAGiCAL",
+          "noteDesigner": "Luxizhel",
+          "noteCounts": {
+            "tap": 494,
+            "hold": 27,
+            "slide": 99,
+            "touch": 17,
+            "break": 83,
+            "total": 720
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2064,
+      "title": "Light year (feat.Sea otter club)",
+      "artist": "N",
+      "bpm": 172,
+      "category": "niconico＆ボーカロイド",
+      "isLocked": true,
+      "charts": [
+        {
+          "type": "dx",
+          "difficulty": 0,
+          "level": "3",
+          "internalLevel": 3,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 176,
+            "hold": 10,
+            "slide": 4,
+            "touch": 12,
+            "break": 4,
+            "total": 206
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 1,
+          "level": "7",
+          "internalLevel": 7,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 296,
+            "hold": 16,
+            "slide": 6,
+            "touch": 11,
+            "break": 6,
+            "total": 335
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 2,
+          "level": "10",
+          "internalLevel": 10,
+          "version": "MAGiCAL",
+          "noteDesigner": "はっぴー",
+          "noteCounts": {
+            "tap": 345,
+            "hold": 26,
+            "slide": 48,
+            "touch": 24,
+            "break": 6,
+            "total": 449
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 3,
+          "level": "13",
+          "internalLevel": 13.2,
+          "version": "MAGiCAL",
+          "noteDesigner": "けんけん法師",
+          "noteCounts": {
+            "tap": 376,
+            "hold": 80,
+            "slide": 80,
+            "touch": 84,
+            "break": 31,
+            "total": 651
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2065,
+      "title": "＼ﾕｰﾓｱ／ feat. 結月ゆかり",
+      "artist": "背面８回宙返り",
+      "bpm": 142,
+      "category": "niconico＆ボーカロイド",
+      "isLocked": true,
+      "charts": [
+        {
+          "type": "dx",
+          "difficulty": 0,
+          "level": "4",
+          "internalLevel": 4,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 176,
+            "hold": 18,
+            "slide": 4,
+            "touch": 12,
+            "break": 4,
+            "total": 214
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 1,
+          "level": "7+",
+          "internalLevel": 7.8,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 270,
+            "hold": 18,
+            "slide": 6,
+            "touch": 26,
+            "break": 6,
+            "total": 326
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 2,
+          "level": "11+",
+          "internalLevel": 11.7,
+          "version": "MAGiCAL",
+          "noteDesigner": "発光ビーバー",
+          "noteCounts": {
+            "tap": 362,
+            "hold": 49,
+            "slide": 46,
+            "touch": 46,
+            "break": 34,
+            "total": 537
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 3,
+          "level": "14",
+          "internalLevel": 14.3,
+          "version": "MAGiCAL",
+          "noteDesigner": "はっぴー",
+          "noteCounts": {
+            "tap": 789,
+            "hold": 45,
+            "slide": 118,
+            "touch": 83,
+            "break": 58,
+            "total": 1093
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
       "id": 2066,
       "title": "ChaosBlue",
       "artist": "GRANRODEO",
@@ -190647,6 +191335,350 @@
             "touch": 74,
             "break": 67,
             "total": 1108
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2073,
+      "title": "チェリーポップ",
+      "artist": "DECO*27",
+      "bpm": 192,
+      "category": "niconico＆ボーカロイド",
+      "isLocked": false,
+      "charts": [
+        {
+          "type": "dx",
+          "difficulty": 0,
+          "level": "4",
+          "internalLevel": 4,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 191,
+            "hold": 10,
+            "slide": 5,
+            "touch": 8,
+            "break": 6,
+            "total": 220
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 1,
+          "level": "7+",
+          "internalLevel": 7.7,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 315,
+            "hold": 12,
+            "slide": 5,
+            "touch": 15,
+            "break": 18,
+            "total": 365
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 2,
+          "level": "10+",
+          "internalLevel": 10.8,
+          "version": "MAGiCAL",
+          "noteDesigner": "Luxizhel",
+          "noteCounts": {
+            "tap": 377,
+            "hold": 48,
+            "slide": 54,
+            "touch": 44,
+            "break": 72,
+            "total": 595
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 3,
+          "level": "13",
+          "internalLevel": 13.2,
+          "version": "MAGiCAL",
+          "noteDesigner": "サファ太",
+          "noteCounts": {
+            "tap": 438,
+            "hold": 72,
+            "slide": 93,
+            "touch": 60,
+            "break": 83,
+            "total": 746
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2074,
+      "title": "モニタリング (Best Friend Remix)",
+      "artist": "DECO*27",
+      "bpm": 132,
+      "category": "niconico＆ボーカロイド",
+      "isLocked": false,
+      "charts": [
+        {
+          "type": "dx",
+          "difficulty": 0,
+          "level": "2",
+          "internalLevel": 2,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 120,
+            "hold": 10,
+            "slide": 4,
+            "touch": 9,
+            "break": 7,
+            "total": 150
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 1,
+          "level": "6",
+          "internalLevel": 6,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 196,
+            "hold": 14,
+            "slide": 8,
+            "touch": 26,
+            "break": 3,
+            "total": 247
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 2,
+          "level": "9+",
+          "internalLevel": 9.7,
+          "version": "MAGiCAL",
+          "noteDesigner": "発光ビーバー",
+          "noteCounts": {
+            "tap": 282,
+            "hold": 28,
+            "slide": 28,
+            "touch": 16,
+            "break": 14,
+            "total": 368
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 3,
+          "level": "13",
+          "internalLevel": 13.3,
+          "version": "MAGiCAL",
+          "noteDesigner": "けんけん法師",
+          "noteCounts": {
+            "tap": 498,
+            "hold": 24,
+            "slide": 112,
+            "touch": 17,
+            "break": 35,
+            "total": 686
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2075,
+      "title": "三不粘をエロい目で見るな",
+      "artist": "山本",
+      "bpm": 120,
+      "category": "niconico＆ボーカロイド",
+      "isLocked": false,
+      "charts": [
+        {
+          "type": "dx",
+          "difficulty": 0,
+          "level": "2",
+          "internalLevel": 2,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 117,
+            "hold": 10,
+            "slide": 4,
+            "touch": 12,
+            "break": 4,
+            "total": 147
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 1,
+          "level": "6",
+          "internalLevel": 6,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 185,
+            "hold": 15,
+            "slide": 6,
+            "touch": 24,
+            "break": 3,
+            "total": 233
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 2,
+          "level": "10",
+          "internalLevel": 10,
+          "version": "MAGiCAL",
+          "noteDesigner": "サファ太",
+          "noteCounts": {
+            "tap": 250,
+            "hold": 66,
+            "slide": 37,
+            "touch": 45,
+            "break": 38,
+            "total": 436
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 3,
+          "level": "13",
+          "internalLevel": 13.4,
+          "version": "MAGiCAL",
+          "noteDesigner": "はっぴー",
+          "noteCounts": {
+            "tap": 483,
+            "hold": 39,
+            "slide": 88,
+            "touch": 73,
+            "break": 64,
+            "total": 747
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2076,
+      "title": "終わってる料理番組",
+      "artist": "かてらざわ",
+      "bpm": 152,
+      "category": "niconico＆ボーカロイド",
+      "isLocked": false,
+      "charts": [
+        {
+          "type": "dx",
+          "difficulty": 0,
+          "level": "2",
+          "internalLevel": 2,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 144,
+            "hold": 10,
+            "slide": 4,
+            "touch": 8,
+            "break": 6,
+            "total": 172
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 1,
+          "level": "7",
+          "internalLevel": 7,
+          "version": "MAGiCAL",
+          "noteDesigner": "-",
+          "noteCounts": {
+            "tap": 241,
+            "hold": 15,
+            "slide": 6,
+            "touch": 25,
+            "break": 6,
+            "total": 293
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 2,
+          "level": "10+",
+          "internalLevel": 10.7,
+          "version": "MAGiCAL",
+          "noteDesigner": "けんけん法師",
+          "noteCounts": {
+            "tap": 394,
+            "hold": 73,
+            "slide": 43,
+            "touch": 13,
+            "break": 14,
+            "total": 537
+          },
+          "availableRegions": [
+            "jp"
+          ]
+        },
+        {
+          "type": "dx",
+          "difficulty": 3,
+          "level": "13",
+          "internalLevel": 13.3,
+          "version": "MAGiCAL",
+          "noteDesigner": "発光ビーバー",
+          "noteCounts": {
+            "tap": 419,
+            "hold": 106,
+            "slide": 81,
+            "touch": 55,
+            "break": 44,
+            "total": 705
           },
           "availableRegions": [
             "jp"
