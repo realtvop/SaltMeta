@@ -1011,7 +1011,7 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "maimai"
             },
             "cn": {
@@ -2637,7 +2637,7 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "maimai"
             },
             "cn": {
@@ -12219,12 +12219,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "maimai"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "maimai"
             },
             "cn": {
@@ -16083,12 +16083,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.6,
+              "internalLevel": 6,
               "version": "maimai PLUS"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.6,
+              "internalLevel": 6,
               "version": "maimai PLUS"
             },
             "cn": {
@@ -19927,12 +19927,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "maimai PLUS"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "maimai PLUS"
             },
             "cn": {
@@ -30138,7 +30138,7 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "cn": {
@@ -35019,12 +35019,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "cn": {
@@ -38108,12 +38108,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "cn": {
@@ -38963,12 +38963,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "cn": {
@@ -45710,12 +45710,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "cn": {
@@ -46982,12 +46982,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.1,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.1,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "cn": {
@@ -47821,12 +47821,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "ORANGE"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "ORANGE"
             },
             "cn": {
@@ -49999,12 +49999,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "GreeN"
             },
             "cn": {
@@ -56249,12 +56249,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "ORANGE"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "ORANGE"
             },
             "cn": {
@@ -56530,12 +56530,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "GreeN PLUS"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "GreeN PLUS"
             },
             "cn": {
@@ -58095,12 +58095,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "ORANGE PLUS"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "ORANGE PLUS"
             },
             "cn": {
@@ -58666,12 +58666,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "GreeN PLUS"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "GreeN PLUS"
             },
             "cn": {
@@ -59651,12 +59651,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "ORANGE"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "ORANGE"
             },
             "cn": {
@@ -60220,12 +60220,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "ORANGE PLUS"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "ORANGE PLUS"
             },
             "cn": {
@@ -67537,7 +67537,7 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.6,
+              "internalLevel": 6,
               "version": "GreeN PLUS"
             },
             "cn": {
@@ -83930,12 +83930,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "ORANGE PLUS"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "ORANGE PLUS"
             },
             "cn": {
@@ -90024,12 +90024,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "PiNK"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "PiNK"
             },
             "cn": {
@@ -105220,12 +105220,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "PiNK PLUS"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "PiNK PLUS"
             },
             "cn": {
@@ -110375,12 +110375,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "MURASAKi PLUS"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "MURASAKi PLUS"
             },
             "cn": {
@@ -111231,12 +111231,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.6,
+              "internalLevel": 6,
               "version": "MURASAKi"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.6,
+              "internalLevel": 6,
               "version": "MURASAKi"
             },
             "cn": {
@@ -119089,12 +119089,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "MURASAKi"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "MURASAKi"
             },
             "cn": {
@@ -130363,12 +130363,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "MURASAKi PLUS"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.5,
+              "internalLevel": 6,
               "version": "MURASAKi PLUS"
             },
             "cn": {
@@ -165624,12 +165624,12 @@
             },
             "intl": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "FiNALE"
             },
             "us": {
               "level": "6",
-              "internalLevel": 7.3,
+              "internalLevel": 6,
               "version": "FiNALE"
             },
             "cn": {
