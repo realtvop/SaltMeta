@@ -12,11 +12,11 @@ async function fetchArcadeSongsData(): Promise<ArcadeSongsData> {
     return data;
 }
 
-export async function getArcadeSongsData(): Promise<MusicMetadataNext> {
+export async function getArcadeSongsData(published: MusicMetadataNext | null): Promise<MusicMetadataNext> {
     const arcadeData = await fetchArcadeSongsData();
     const [lxnsData, chartStats] = await Promise.all([
         fetchLxnsData(arcadeData.versions),
         fetchChartStats(),
     ]);
-    return convertArcadeSongsData(arcadeData, lxnsData, chartStats);
+    return convertArcadeSongsData(arcadeData, lxnsData, chartStats, published);
 }

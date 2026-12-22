@@ -7,6 +7,11 @@
 - Song IDs: [AquaNet](https://aquadx.net/), [SimaiHub](https://simaihub.dev/) (songs AquaNet does not have yet)
 - Covers: [AquaNet](https://aquadx.net/)
 
+### Region constants
+
+arcade-songs lists other servers as differences from Japan, and those can lag behind a Japanese update.
+While the international or US server is on an older version, its previously published level and constant are kept unless the source gives an explicit value (`sources/arcade-songs/regionFreeze.ts`).
+
 ### Chinese Aliases
 
 - [落雪](https://maimai.lxns.net)

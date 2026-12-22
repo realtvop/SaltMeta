@@ -1,7 +1,7 @@
 import { writeFile } from "node:fs/promises";
 import { getArcadeSongsData } from "./sources/arcade-songs";
 import { downloadCovers, COVERS_DIR } from "./downloadCovers";
-import { compactMusicMetadata, compactNextMusicMetadata, convertNextToLegacy } from "../types";
+import { compactMusicMetadata, compactNextMusicMetadata, convertNextToLegacy, type MusicMetadataNext } from "../types";
 import { fetchChineseAliases } from "./sources/aliases";
 
 const META_PATH = new URL("../meta.json", import.meta.url);
@@ -11,9 +11,14 @@ const META_NEXT_PATH = new URL("../meta.next.json", import.meta.url);
 const META_NEXT_COMPACTED_PATH = new URL("../meta.next.compacted.json", import.meta.url);
 const META_NEXT_UNFORMATTED_PATH = new URL("../meta.next.unformatted.json", import.meta.url);
 
+async function readPublishedMetadata(): Promise<MusicMetadataNext | null> {
+	const file = Bun.file(META_NEXT_PATH);
+	return await file.exists() ? await file.json() as MusicMetadataNext : null;
+}
+
 async function main() {
 	const [data, cnAliasMap] = await Promise.all([
-		getArcadeSongsData(),
+		getArcadeSongsData(await readPublishedMetadata()),
 		fetchChineseAliases(),
 	]);
 
