@@ -1,5 +1,6 @@
 import localData from "../../songidsource/songid.json";
 import { fetchMusicIDList, type AquaDXMusicCandidate } from "./aquadx";
+import { fetchSimaiHubCandidates } from "./simaihub";
 import type { Song } from "./arcade-songs/types";
 
 const TITLE_SIMILARITY_THRESHOLD = 0.88;
@@ -46,7 +47,7 @@ async function getSongIDs(): Promise<SongIDCandidate[]> {
     songIDsCachePromise = (async () => {
         const mergedMap = new Map<string, SongIDCandidate>();
 
-        const aquadxData = await fetchMusicIDList();
+        const [aquadxData, simaiHubData] = await Promise.all([fetchMusicIDList(), fetchSimaiHubCandidates()]);
         for (const candidate of aquadxData) {
             mergedMap.set(candidate.id, toSongIDCandidate(candidate));
         }
@@ -57,10 +58,16 @@ async function getSongIDs(): Promise<SongIDCandidate[]> {
             mergedMap.set(id, existing ? { ...existing, name } : { id, name });
         }
 
-        return Array.from(mergedMap.values());
+        return addMissingCandidates(Array.from(mergedMap.values()), simaiHubData);
     })();
 
     return songIDsCachePromise;
+}
+
+// Existing entries win: SimaiHub renames some old songs (e.g. "GO!!! [SD]").
+export function addMissingCandidates(candidates: SongIDCandidate[], additional: SongIDCandidate[]): SongIDCandidate[] {
+    const knownIds = new Set(candidates.map(candidate => candidate.id));
+    return [...candidates, ...additional.filter(candidate => !knownIds.has(candidate.id))];
 }
 
 function toSongIDCandidate(candidate: AquaDXMusicCandidate): SongIDCandidate {
