@@ -35,10 +35,10 @@ describe("DXRating aliases", () => {
         expect(known.get(8)).toEqual(["真爱歌"]);
     });
 
-    test("skips aliases that only differ in case, spaces or width, and the title itself", () => {
+    test("skips aliases that only differ in case, spaces or width", () => {
         const merged = mergeDxratingAliases(
             new Map([[8, ["Milk Milk"]]]),
-            ["milkmilk", "ＭＩＬＫ milk", "true love song", "TLS", "tls", "\u200B"].map(name => ({ song_id: "True Love Song", name })),
+            ["milkmilk", "ＭＩＬＫ milk", "TLS", "tls", "\u200B"].map(name => ({ song_id: "True Love Song", name })),
             [makeMusic(8, "True Love Song")],
         );
         expect(merged.get(8)).toEqual(["Milk Milk", "TLS"]);

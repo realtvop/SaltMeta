@@ -24,4 +24,6 @@ While the international or US server is on an older version, its previously publ
 - yuzuchan
 - [DXRating](https://dxrating.net) (Data from DXRating)
 
+Aliases that only repeat the title (ignoring case, spaces and full-width forms) are dropped, whatever the source; yuzuchan has one for most songs.
+
 DXRating aliases are matched by song title and come last. Skipped are aliases a song already has (ignoring case, spaces and full-width forms), links, aliases put on more than 5 songs, and songs that share a title (`sources/dxrating.ts`).

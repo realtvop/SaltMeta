@@ -1,4 +1,5 @@
 import { tagLanguages, type ChartNext, type LocalizedText, type MusicMetadataNext, type MusicNext } from "../../types";
+import { normalizeAlias } from "./aliases";
 
 const API_URL = "https://miruku.dxrating.net/api/v1";
 // Anyone signed in to DXRating can add an alias; one put on more songs than this names none of them.
@@ -64,11 +65,6 @@ function groupMusicsByTitle(musics: MusicNext[]): Map<string, MusicNext[]> {
     return byTitle;
 }
 
-/** Ignores case, spaces and full-width forms, so "Ｍilk milk" and "milkmilk" are the same alias. */
-function normalizeAlias(alias: string): string {
-    return alias.normalize("NFKC").toLowerCase().replace(/[\s\u200B]+/g, "");
-}
-
 /** Adds the DXRating aliases a song does not have yet. Songs that share a title are skipped. */
 export function mergeDxratingAliases(
     aliasMap: Map<number, string[]>,
@@ -95,7 +91,7 @@ export function mergeDxratingAliases(
         if (!key || NOT_AN_ALIAS.test(alias) || songsByAlias.get(key)!.size > MAX_SONGS_PER_ALIAS) continue;
 
         const known = merged.get(music.id) ?? [];
-        const seen = seenByMusic.get(music.id) ?? new Set([music.title, ...known].map(normalizeAlias));
+        const seen = seenByMusic.get(music.id) ?? new Set(known.map(normalizeAlias));
         seenByMusic.set(music.id, seen);
         if (seen.has(key)) continue;
         seen.add(key);

@@ -2,7 +2,7 @@ import { writeFile } from "node:fs/promises";
 import { getArcadeSongsData } from "./sources/arcade-songs";
 import { downloadCovers, COVERS_DIR } from "./downloadCovers";
 import { compactMusicMetadata, compactNextMusicMetadata, convertNextToLegacy, type MusicMetadataNext } from "../types";
-import { fetchChineseAliases } from "./sources/aliases";
+import { fetchChineseAliases, removeTitleAliases } from "./sources/aliases";
 import { addDxratingTags, fetchDxratingAliases, fetchDxratingTags, mergeDxratingAliases } from "./sources/dxrating";
 
 const META_PATH = new URL("../meta.json", import.meta.url);
@@ -30,8 +30,8 @@ async function main() {
 	const nextDataWithAliases = {
 		...data,
 		musics: data.musics.map(music => {
-			const aliases = aliasMap.get(music.id);
-			return aliases?.length ? { ...music, aliases: { cn: aliases } } : music;
+			const aliases = removeTitleAliases(music.title, aliasMap.get(music.id) ?? []);
+			return aliases.length ? { ...music, aliases: { cn: aliases } } : music;
 		}),
 	};
 

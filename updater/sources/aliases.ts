@@ -23,6 +23,17 @@ function normalizeId(id: number): number {
     return id > 10_0000 ? id : id % 1_0000;
 }
 
+/** Ignores case, spaces and full-width forms, so "Ｍilk milk" and "milkmilk" are the same alias. */
+export function normalizeAlias(alias: string): string {
+    return alias.normalize("NFKC").toLowerCase().replace(/[\s\u200B]+/g, "");
+}
+
+/** Drops the aliases that are just the title again; yuzuchan lists it, usually in lower case, for most songs. */
+export function removeTitleAliases(title: string, aliases: string[]): string[] {
+    const titleKey = normalizeAlias(title);
+    return aliases.filter(alias => normalizeAlias(alias) !== titleKey);
+}
+
 function pushAliases(map: Map<number, string[]>, id: number, aliases: string[] | undefined) {
     if (!aliases?.length) return;
     const target = map.get(id) ?? [];
