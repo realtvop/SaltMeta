@@ -22,6 +22,7 @@ maimai DX 歌曲元数据和封面图片。
     - [MusicNext](#musicnext)
     - [ChartNext](#chartnext)
     - [ChartRegionData](#chartregiondata)
+    - [Tag 与 TagGroup](#tag-与-taggroup)
     - [FitDiffDF](#fitdiffdf)
   - [压缩格式](#压缩格式)
     - [MusicCompacted](#musiccompacted)
@@ -62,6 +63,8 @@ URL: `https://meta.salt.realtvop.top/meta.next.json` `https://meta.salt.realtvop
 export interface MusicMetadataNext {
     musics: MusicNext[];
     versions: Version[];
+    tagGroups?: TagGroup[];
+    tags?: Tag[];
 }
 ```
 
@@ -73,6 +76,8 @@ URL: `https://meta.salt.realtvop.top/meta.next.compacted.json`
 export interface MusicMetadataNextCompacted {
     musics: MusicNextCompacted[];
     versions: VersionCompacted[];
+    tagGroups?: TagGroup[];
+    tags?: Tag[];
 }
 ```
 
@@ -218,6 +223,7 @@ interface ChartNext {
     };
     regions: Partial<Record<AvailableRegion, ChartRegionData | null>>;
     fitDiffDF?: FitDiffDF; // 来自 diving-fish chart_stats 的拟合难度统计（仅 next 格式）
+    tags?: number[]; // 顶层 `tags` 里的 id
 }
 ```
 
@@ -234,6 +240,26 @@ interface ChartRegionData {
 ```
 
 `version` 通常是版本名字符串。国服 (`cn`) 可以使用数字年份，语义与旧格式的 `regionVersionOverride.cn` 一致。
+
+#### Tag 与 TagGroup
+
+来自 [DXRating](https://dxrating.net) 的社区谱面标签（Data from DXRating），仅 next 格式携带。名称放在顶层的 `tags` 和 `tagGroups`，每个谱面只列出标签 id。压缩格式里这两个列表的结构与此处相同。这些字段都是可选的。
+
+```typescript
+type LocalizedText = Record<"zh-Hans" | "ja" | "en", string>;
+
+interface TagGroup {
+    id: number;
+    name: LocalizedText;
+}
+
+interface Tag {
+    id: number;
+    groupId: number | null;
+    name: LocalizedText;
+    description?: LocalizedText; // Markdown
+}
+```
 
 #### FitDiffDF
 
@@ -316,6 +342,7 @@ type ChartNextCompacted = [
     string, // 3. 谱面设计者
     [number, number, number | null, number, number], // 4. 物量: [tap, hold, slide, touch, break]
     FitDiffDFCompacted | null, // 5. fitDiffDF: 当 diving-fish 没有该谱面数据时为 null
+    number[]?, // 6. 标签 id，谱面没有标签时省略
 ]
 ```
 

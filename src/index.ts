@@ -6,6 +6,7 @@ import {
     convertNextCompactedToNormal,
     convertNextToLegacy,
     NEXT_COMPACTED_VERSION,
+    tagLanguages,
 } from "../types";
 import type {
     AvailableRegion,
@@ -16,6 +17,7 @@ import type {
     ChartRegionCompacted,
     ChartRegionData,
     ChartRegions,
+    LocalizedText,
     Music,
     MusicCompacted,
     MusicDifficultyID,
@@ -25,6 +27,9 @@ import type {
     MusicMetadataNextCompacted,
     MusicNext,
     MusicNextCompacted,
+    Tag,
+    TagGroup,
+    TagLanguage,
     Version,
     VersionCompacted,
     VersionReferenceCompacted,
@@ -185,6 +190,7 @@ export {
     convertNextToLegacy,
     categories,
     NEXT_COMPACTED_VERSION,
+    tagLanguages,
 };
 export type {
     AvailableRegion,
@@ -195,6 +201,7 @@ export type {
     ChartRegionCompacted,
     ChartRegionData,
     ChartRegions,
+    LocalizedText,
     Music,
     MusicCompacted,
     MusicDifficultyID,
@@ -204,6 +211,9 @@ export type {
     MusicMetadataNextCompacted,
     MusicNext,
     MusicNextCompacted,
+    Tag,
+    TagGroup,
+    TagLanguage,
     Version,
     VersionCompacted,
     VersionReferenceCompacted,

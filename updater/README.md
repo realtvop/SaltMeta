@@ -7,6 +7,12 @@
 - Song IDs: [AquaNet](https://aquadx.net/), [SimaiHub](https://simaihub.dev/) (songs AquaNet does not have yet)
 - Covers: [AquaNet](https://aquadx.net/)
 
+- Chart tags: [DXRating](https://dxrating.net) (Data from DXRating)
+
+### Chart tags
+
+DXRating tags are matched by song title, chart type and difficulty (`sources/dxrating.ts`). Only the Chinese, Japanese and English texts are kept. A chart that has every tag gets none.
+
 ### Region constants
 
 arcade-songs lists other servers as differences from Japan, and those can lag behind a Japanese update.

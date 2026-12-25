@@ -60,6 +60,7 @@ Use the prebuilt IIFE bundle (global name `MaimaiMetadata`).
     - [MusicNext](#musicnext)
     - [ChartNext](#chartnext)
     - [ChartRegionData](#chartregiondata)
+    - [Tag & TagGroup](#tag--taggroup)
     - [FitDiffDF](#fitdiffdf)
   - [Compacted Format](#compacted-format)
     - [MusicCompacted](#musiccompacted)
@@ -100,6 +101,8 @@ These files use the next format. Each chart stores region-specific `level`, `int
 export interface MusicMetadataNext {
     musics: MusicNext[];
     versions: Version[];
+    tagGroups?: TagGroup[];
+    tags?: Tag[];
 }
 ```
 
@@ -111,6 +114,8 @@ URL: `https://meta.salt.realtvop.top/meta.next.compacted.json`
 export interface MusicMetadataNextCompacted {
     musics: MusicNextCompacted[];
     versions: VersionCompacted[];
+    tagGroups?: TagGroup[];
+    tags?: Tag[];
 }
 ```
 
@@ -256,6 +261,7 @@ interface ChartNext {
     };
     regions: Partial<Record<AvailableRegion, ChartRegionData | null>>;
     fitDiffDF?: FitDiffDF; // Fitted difficulty statistics from diving-fish chart_stats (next format only)
+    tags?: number[]; // ids in the top-level `tags`
 }
 ```
 
@@ -272,6 +278,26 @@ interface ChartRegionData {
 ```
 
 `version` is usually a version name string. China (`cn`) may use a numeric version year, matching the legacy `regionVersionOverride.cn` behavior.
+
+#### Tag & TagGroup
+
+Community chart tags from [DXRating](https://dxrating.net) (Data from DXRating), next format only. `tags` and `tagGroups` at the top level hold the names, and each chart lists tag ids. The compacted format keeps both lists as they are here. All of these fields are optional.
+
+```typescript
+type LocalizedText = Record<"zh-Hans" | "ja" | "en", string>;
+
+interface TagGroup {
+    id: number;
+    name: LocalizedText;
+}
+
+interface Tag {
+    id: number;
+    groupId: number | null;
+    name: LocalizedText;
+    description?: LocalizedText; // Markdown
+}
+```
 
 #### FitDiffDF
 
@@ -354,6 +380,7 @@ type ChartNextCompacted = [
     string, // 3. noteDesigner
     [number, number, number | null, number, number], // 4. noteCounts: [tap, hold, slide, touch, break]
     FitDiffDFCompacted | null, // 5. fitDiffDF: null when diving-fish has no stats for this chart
+    number[]?, // 6. tag ids, left out when the chart has no tags
 ]
 ```
 

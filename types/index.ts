@@ -8,6 +8,7 @@ export {
     convertNextCompactedToNormal,
     convertNextToLegacy,
     NEXT_COMPACTED_VERSION,
+    tagLanguages,
 } from "./next";
 
 export type { Music, Chart, FitDiffDF, Version } from "./normal";
@@ -19,10 +20,14 @@ export type {
     ChartRegionCompacted,
     ChartRegionData,
     ChartRegions,
+    LocalizedText,
     MusicMetadataNext,
     MusicMetadataNextCompacted,
     MusicNext,
     MusicNextCompacted,
+    Tag,
+    TagGroup,
+    TagLanguage,
     VersionReferenceCompacted,
 } from "./next";
 export type { AvailableRegion, MusicDifficultyID } from "./data";

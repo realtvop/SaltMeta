@@ -11,6 +11,24 @@ export interface ChartRegionData {
 
 export type ChartRegions = Partial<Record<AvailableRegion, ChartRegionData | null>>;
 
+export const tagLanguages = ["zh-Hans", "ja", "en"] as const;
+
+export type TagLanguage = typeof tagLanguages[number];
+
+export type LocalizedText = Record<TagLanguage, string>;
+
+export interface TagGroup {
+    id: number;
+    name: LocalizedText;
+}
+
+export interface Tag {
+    id: number;
+    groupId: number | null;
+    name: LocalizedText;
+    description?: LocalizedText;
+}
+
 export interface MusicNext {
     id: number;
     title: string;
@@ -42,11 +60,14 @@ export interface ChartNext {
     };
     regions: ChartRegions;
     fitDiffDF?: FitDiffDF;
+    tags?: number[]; // ids in MusicMetadataNext.tags
 }
 
 export interface MusicMetadataNext {
     musics: MusicNext[];
     versions: Version[];
+    tagGroups?: TagGroup[];
+    tags?: Tag[];
 }
 
 export type VersionReferenceCompacted = number | ["raw", string | number];
@@ -66,6 +87,7 @@ export type ChartNextCompacted = [
     string, // noteDesigner
     [number, number, number | null, number, number], // noteCounts: [tap, hold, slide, touch, break]
     FitDiffDFCompacted | null, // fitDiffDF
+    number[]?, // tags, left out when the chart has none
 ];
 
 export type MusicNextCompacted = [
@@ -88,6 +110,15 @@ export interface MusicMetadataNextCompacted {
     version: number;
     musics: MusicNextCompacted[];
     versions: VersionCompacted[];
+    tagGroups?: TagGroup[];
+    tags?: Tag[];
+}
+
+function pickTagLists({ tagGroups, tags }: { tagGroups?: TagGroup[]; tags?: Tag[] }) {
+    return {
+        ...(tagGroups ? { tagGroups } : {}),
+        ...(tags ? { tags } : {}),
+    };
 }
 
 const regionPriority: AvailableRegion[] = ["jp", "intl", "us", "cn"] as AvailableRegion[];
@@ -169,7 +200,7 @@ export function compactNextMusicMetadata(metadata: MusicMetadataNext): MusicMeta
                 compactVersionReference(data.version, versionIndexMap),
             ]) as ChartRegionCompacted[];
 
-            return [
+            const compactedChart: ChartNextCompacted = [
                 typeIndex,
                 chart.difficulty,
                 regionEntries,
@@ -183,6 +214,8 @@ export function compactNextMusicMetadata(metadata: MusicMetadataNext): MusicMeta
                 ],
                 chart.fitDiffDF ? compactFitDiffDF(chart.fitDiffDF) : null,
             ];
+            if (chart.tags?.length) compactedChart.push(chart.tags);
+            return compactedChart;
         });
 
         return [
@@ -198,7 +231,7 @@ export function compactNextMusicMetadata(metadata: MusicMetadataNext): MusicMeta
         ];
     });
 
-    return { version: NEXT_COMPACTED_VERSION, musics, versions };
+    return { version: NEXT_COMPACTED_VERSION, musics, versions, ...pickTagLists(metadata) };
 }
 
 export function convertNextCompactedToNormal(compacted: MusicMetadataNextCompacted): MusicMetadataNext {
@@ -230,7 +263,7 @@ export function convertNextCompactedToNormal(compacted: MusicMetadataNextCompact
                 throw new Error(`Invalid next chart payload for music ${id}`);
             }
 
-            const [typeIndex, difficulty, regionEntries, noteDesigner, noteCountsCompacted, fitDiffDFCompacted] = compactedChart;
+            const [typeIndex, difficulty, regionEntries, noteDesigner, noteCountsCompacted, fitDiffDFCompacted, tags] = compactedChart;
             const type = typeIndex === 0 ? "sd" : typeIndex === 1 ? "dx" : typeIndex === 2 ? "utage" : null;
             if (!type) {
                 throw new Error(`Chart type index ${typeIndex} not found for music ${id}`);
@@ -277,6 +310,7 @@ export function convertNextCompactedToNormal(compacted: MusicMetadataNextCompact
                 ...(fitDiffDFCompacted && Array.isArray(fitDiffDFCompacted)
                     ? { fitDiffDF: expandFitDiffDF(fitDiffDFCompacted as FitDiffDFCompacted) }
                     : {}),
+                ...(tags?.length ? { tags } : {}),
             };
         });
 
@@ -293,7 +327,7 @@ export function convertNextCompactedToNormal(compacted: MusicMetadataNextCompact
         return comment ? { ...withAliases, comment } : withAliases;
     });
 
-    return { musics, versions };
+    return { musics, versions, ...pickTagLists(compacted) };
 }
 
 export function convertNextToLegacy(metadata: MusicMetadataNext): { musics: Music[]; versions: Version[] } {
