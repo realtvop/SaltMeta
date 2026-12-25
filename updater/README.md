@@ -16,3 +16,6 @@ While the international or US server is on an older version, its previously publ
 
 - [落雪](https://maimai.lxns.net)
 - yuzuchan
+- [DXRating](https://dxrating.net) (Data from DXRating)
+
+DXRating aliases are matched by song title and come last. Skipped are aliases a song already has (ignoring case, spaces and full-width forms), links, aliases put on more than 5 songs, and songs that share a title (`sources/dxrating.ts`).
