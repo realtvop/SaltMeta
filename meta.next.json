@@ -434154,7 +434154,12 @@
             14
           ]
         }
-      ]
+      ],
+      "aliases": {
+        "cn": [
+          "lumination"
+        ]
+      }
     },
     {
       "id": 2027,
@@ -436884,7 +436889,10 @@
               "internalLevel": 14.3,
               "version": "MAGiCAL"
             }
-          }
+          },
+          "tags": [
+            17
+          ]
         }
       ]
     },
